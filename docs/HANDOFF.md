@@ -13,7 +13,7 @@
 | GitHub repo `CHIINGTING/egypt-travel`（public，預設分支 `main`） | ✅ 已 push；舊的 `master` 已刪除 |
 | CI workflow | ✅ 通過 |
 | Deploy to GitHub Pages workflow | ❌ 失敗：**GitHub Pages 尚未啟用**（404） |
-| Supabase 專案 | ❌ 尚未建立 |
+| Supabase 專案 | ✅ 已建立（ref `zpggpofzmvlcxhhmskia`），資料表尚未建立 |
 | 私人檔案（SRC-001 PDF、原文摘錄、WhatsApp 聯絡方式） | ✅ 備份在 private repo `CHIINGTING/egypt-travel-private` |
 
 ## 2. 重灌後還原步驟
@@ -33,6 +33,16 @@
 4. 建立 `.env.local`：`cp .env.example .env.local`，有 Supabase 之後再填（見 §3）。
 5. 啟動：`npm run dev`，開 **http://localhost:5173/egypt-travel/**（結尾的 `/egypt-travel/` 不可省略）。
    - 若出現「Found another Vite dev process」，代表已經有一個在跑，直接開網址即可，或先 `Ctrl + C` 停掉舊的。
+
+## 2.1 Supabase 連線資訊（公開值，可安心記錄）
+
+```
+VITE_SUPABASE_URL=https://zpggpofzmvlcxhhmskia.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_O3XlDUyiFxNn_KMLPq-3kw_l-Zl9JIB
+```
+
+這兩個值本來就會打包進公開網頁。重灌後直接貼進 `.env.local`。GitHub Actions Variables 已設定這兩個值，Secret `SUPABASE_PROJECT_REF` 也已設定。
+Database Password、Secret key、service_role **不記錄在這裡**，由維護者自行保管。
 
 ## 3. 待辦（需要維護者手動處理）
 
