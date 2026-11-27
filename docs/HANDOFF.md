@@ -13,8 +13,8 @@
 | GitHub repo `CHIINGTING/egypt-travel`（public，預設分支 `main`） | ✅ 已 push；舊的 `master` 已刪除 |
 | CI workflow | ✅ 通過 |
 | Deploy to GitHub Pages workflow | ❌ 失敗：**GitHub Pages 尚未啟用**（404） |
-| Supabase 專案 | ✅ 已建立（ref `zpggpofzmvlcxhhmskia`），資料表尚未建立 |
-| Phase 1 migration（4 個）＋ pgTAP（396 tests） | ✅ 本機通過、已審查；**尚未套用到雲端**（等 Secrets） |
+| Supabase 專案 | ✅ 已建立（ref `zpggpofzmvlcxhhmskia`）；Secrets 已設定 |
+| Phase 1 migration（4 個）＋ pgTAP（396 tests） | ✅ 已審查；2026-11-28 已套用到雲端（資料表是空的，212 筆行程資料尚未寫入） |
 | 私人檔案（SRC-001 PDF、原文摘錄、WhatsApp 聯絡方式） | ✅ 備份在 private repo `CHIINGTING/egypt-travel-private` |
 
 ## 2. 重灌後還原步驟

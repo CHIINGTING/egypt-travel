@@ -50,7 +50,7 @@
   - `prices` 剛好連結一個項目；`vendors` 未確認可公開時不能填電話
 - [ ] Seed 測試：執行兩次 `seed-apply`，筆數不變；修改一筆後再執行，修改仍保留。
 - [x] `migrate.yml`：main 上有 migration 變更時，先跑 pgTAP，通過後 `supabase db push --remote`。
-- [ ] 套用到遠端（需要 Secrets `SUPABASE_ACCESS_TOKEN`、`SUPABASE_DB_PASSWORD`）。
+- [x] 套用到遠端（2026-11-28，Migrate Supabase workflow）。
 - [ ] 遠端關閉 Supabase Auth 註冊。
 - [x] `npm run db:types` → `src/data/database.types.ts`（CI 會檢查是否最新）。
 
