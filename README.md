@@ -6,7 +6,7 @@
 - 路線：開羅 → 黑白沙漠 → 阿斯旺 → 阿布辛貝 → 盧克索 → 胡爾加達 → 錫瓦 → 開羅
 - 主幣別 TWD，支援 TWD、EGP、USD、EUR；旅伴人數待定
 
-完整行程見 [docs/TRIP_OVERVIEW.md](docs/TRIP_OVERVIEW.md)。
+完整行程見 [docs/TRIP_OVERVIEW.md](docs/TRIP_OVERVIEW.md)。目前狀態、待辦與重灌後的還原步驟見 [docs/HANDOFF.md](docs/HANDOFF.md)。
 
 ## 目前進度
 
@@ -102,7 +102,7 @@ docs/                    設計文件
 
 ### 參考資料的使用限制
 
-SRC-001（@ks__tw《埃及行程 2025年8月》）是第三方文件，尚未確認可以再散布。原始 PDF、逐頁原文與其中的個人 WhatsApp 聯絡方式只存在本機，不會出現在 repo 或網站上。若取得作者同意，再另外處理。
+SRC-001（@ks__tw《埃及行程 2025年8月》）是第三方文件，尚未確認可以再散布。原始 PDF、逐頁原文與其中的個人 WhatsApp 聯絡方式只存在本機與私人 repo `CHIINGTING/egypt-travel-private`，不會出現在公開 repo 或網站上。若取得作者同意，再另外處理。
 
 ### 緊急處理
 

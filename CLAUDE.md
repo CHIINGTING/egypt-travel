@@ -7,6 +7,7 @@
 - [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md)
 - [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md)
 - [docs/IMPLEMENTATION_PLAN.md](docs/IMPLEMENTATION_PLAN.md)
+- [docs/HANDOFF.md](docs/HANDOFF.md) — **先讀這份**：目前狀態、待辦、待決定事項、私人檔案（private repo）還原方式
 - [docs/TRIP_OVERVIEW.md](docs/TRIP_OVERVIEW.md) — 實際行程（2027-04-01～04-18，18 天）
 - [docs/DATA_IMPORT_REPORT.md](docs/DATA_IMPORT_REPORT.md) — 已匯入的資料與待確認事項
 
