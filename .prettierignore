@@ -3,11 +3,11 @@ coverage/
 node_modules/
 package-lock.json
 # 設計文件與資料由其他流程維護，不由 Prettier 改寫
-docs/
-data/
-data-import/
-documents/
-backups/
+/docs/
+/data/
+/data-import/
+/documents/
+/backups/
 .claude/
 CLAUDE.md
 *.pdf

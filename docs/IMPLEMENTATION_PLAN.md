@@ -32,13 +32,15 @@
 
 ## Phase 1 — Database ＋ Seed
 
-- [ ] Migration `0001_foundation`：`app` schema、enums（`item_status`、`transport_mode`、`source_kind`、`price_type`、`price_unit`、`verification_status`）、`app_settings`、`revisions`、`app.before_write()`、`app.enforce_row_cap()`、`app.audit()`、`app.attach_standard()`、`app.audited_tables()`、`restore_revision()`。
-- [ ] Migration `0002_entities`：DATA_SCHEMA v3 的所有 Entity 表、constraints、indexes、`attach_standard()`。
-- [ ] Migration `0003_storage`：`attachments` bucket 與 policies。
-- [ ] Migration `0004_backup_role`：`backup_reader` 角色（不含密碼）。
+本機部分已完成（2026-11-28）：4 個 migration、6 個 pgTAP 測試檔（396 tests 全過）、`migrate.yml`、CI 的 `db` job、`src/data/database.types.ts`。實作差異見 DATA_SCHEMA §11。尚未完成：套用到遠端、`seed-apply`。
+
+- [x] Migration `0001_foundation`：`app` schema、enums（`item_status`、`transport_mode`、`source_kind`、`price_type`、`price_unit`、`verification_status`）、`app_settings`、`revisions`、`app.before_write()`、`app.enforce_row_cap()`、`app.audit()`、`app.attach_standard()`、`app.audited_tables()`、`restore_revision()`。
+- [x] Migration `0002_entities`：DATA_SCHEMA v3 的所有 Entity 表、constraints、indexes、`attach_standard()`。
+- [x] Migration `0003_storage`：`attachments` bucket 與 policies。
+- [x] Migration `0004_backup_role`：`backup_reader` 角色（不含密碼）。
 - [ ] `scripts/seed-apply.mjs`：讀 `data/seeds/`，代碼 → UUIDv5、`day_number` → 日期、`sources[]` → `source_id` / `source_pages` / `source_links`、`_review` → notes；`insert … on conflict do nothing`；支援 `--dry-run`；使用 Publishable Key。每批 ≤ 100 筆、批次間暫停，確保低於 `app_settings.write_limit_per_minute`（預設 600／分鐘，212 筆不會觸發；日後資料量大時分批即可，不需調高上限）。
 - [ ] `supabase/seed.sql` 只用於本機開發：由 `seed-apply --emit-sql` 產生，與 `data/seeds/` 一致。
-- [ ] pgTAP 測試（`supabase test db`）：
+- [x] pgTAP 測試（`supabase test db`，`npm run db:test`）：
   - anon 可 select / insert / update；anon `delete` 失敗
   - anon 寫入 `revisions`、`app_settings` 失敗
   - update 後 version +1，並產生 revision；`code` 無法修改
@@ -47,8 +49,10 @@
   - 唯讀開關、節流、筆數上限、CHECK constraints 生效
   - `prices` 剛好連結一個項目；`vendors` 未確認可公開時不能填電話
 - [ ] Seed 測試：執行兩次 `seed-apply`，筆數不變；修改一筆後再執行，修改仍保留。
-- [ ] `migrate.yml`：main 上有 migration 變更時執行 `supabase db push`。
-- [ ] `supabase gen types typescript > src/data/database.types.ts`。
+- [x] `migrate.yml`：main 上有 migration 變更時，先跑 pgTAP，通過後 `supabase db push --remote`。
+- [ ] 套用到遠端（需要 Secrets `SUPABASE_ACCESS_TOKEN`、`SUPABASE_DB_PASSWORD`）。
+- [ ] 遠端關閉 Supabase Auth 註冊。
+- [x] `npm run db:types` → `src/data/database.types.ts`（CI 會檢查是否最新）。
 
 **完成條件**：`supabase test db` 全數通過；遠端資料庫已套用 migration 與 seed（212 筆）。
 

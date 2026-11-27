@@ -2,7 +2,7 @@
 
 > 版本：v3（2026-11-27）— 依實際行程與 SRC-001 補上區域、多筆價格、業者、餐廳、活動、旅行必備資訊與來源追溯。
 > 仍然沒有 users / roles / memberships / invitations 等資料表。
-> 正式定義以 `supabase/migrations/` 為準；本文件說明設計，並提供關鍵 SQL。
+> 正式定義以 `supabase/migrations/` 為準；本文件說明設計，並提供關鍵 SQL。實作與本文件 SQL 範例的差異見 §11。
 
 ## 0. v2 → v3 變更摘要
 
@@ -274,8 +274,11 @@
 ### 3.17 `checklist_items`
 `title`、`category`（`flight` / `transport` / `lodging` / `quote` / `ticket` / `itinerary` / `documents` / `budget` / `safety` / `packing` / `planning`）、`kind`（`missing_info` / `todo` / `packing`）、`related jsonb`（`[{"table": "...", "id": "..."}]`）、`dates date[]`、`owner_name`（自由輸入，不是帳號）、`due_date` ＋ 共同欄位。`status = 'done'` 表示完成。
 
-### 3.18 `revisions`、`app_settings`
-與 v2 相同（anon 只能讀）。
+### 3.18 `revisions`、`app_settings`（anon 只能讀）
+
+`revisions`：`id bigint identity`、`table_name`、`row_id uuid`、`op`（`insert` / `update` / `soft_delete` / `undelete` / `restore` / `hard_delete`）、`row_version`、`old_data jsonb`、`new_data jsonb`、`changed_at`。索引 `(table_name, row_id, id desc)`、`(changed_at)`。
+
+`app_settings`：單列 `id = 1`；`read_only boolean default false`、`write_limit_per_minute integer default 600`、`max_rows_per_table integer default 5000`、`updated_at`。已加入 Realtime，前端可即時得知唯讀開關。
 
 ## 4. 預算計算規則
 
@@ -536,3 +539,27 @@ Seed 紀錄與資料庫欄位的差異：
 | `"equivalent_of_code"`、`"alternative_to_code"` | 對應的 `*_id` |
 
 **Seed 只新增、不覆蓋**：`scripts/seed-apply.mjs` 以 `insert … on conflict (id) do nothing` 寫入，已存在的資料（包括旅伴在網站上修改過的）完全不會被改動。重新執行是安全的（idempotent）。
+
+## 11. 實作差異（Phase 1，2026-11-28）
+
+`supabase/migrations/` 與本文件 §5 SQL 範例的差異。以 migration 為準。
+
+| # | 差異 | 原因 |
+|---|---|---|
+| 1 | `restore_revision()` 明確列出非 generated 欄位 | 原範例 `insert … select *` 遇到 `lodgings.nights` 會失敗 |
+| 2 | `restore_revision()` 自行檢查唯讀開關與寫入節流（呼叫者為 anon / authenticated 時） | SECURITY DEFINER 執行時 trigger 看到的身分是 postgres，原本會繞過檢查。**唯讀期間旅伴也無法還原** |
+| 3 | `restore_revision()` 回傳還原後的整筆資料（含新 version）；找不到時 errcode `P0002` | 前端需要新的 version 才能繼續編輯 |
+| 4 | `audit()` 先判斷 `app.restoring`，再判斷 INSERT | 硬刪除後重建也記為 `restore` |
+| 5 | `enforce_row_cap()` 只限制 anon / authenticated；錯誤 hint `row_cap` | 與 `before_write()` 一致；維護者匯入不受限 |
+| 6 | `attach_standard()` 拒絕不在 `audited_tables()` 中的表名 | 防止漏登錄 |
+| 7 | `source_links.ref_table`、`attachments.ref_table` 的 CHECK 使用常數清單 | CHECK 呼叫 `app.*` 會需要 anon 的 EXECUTE 權限；pgTAP 測試確保兩者與 `audited_tables()` 一致。**新增 Entity 表時要一併更新這兩個 CHECK** |
+| 8 | 幣別欄位為 `text` + `^[A-Z]{3}$`（不是 `char(3)`）；`prices`、`exchange_rates` 以 trigger `app.check_currency_supported` 檢查是否在 `supported_currencies` 中 | `char` 會補空白 |
+| 9 | 文字長度與必填慣例寫在 entities migration 開頭（code 1–100、名稱 1–200、長文字 1–5000、URL ≤ 2000…）；**不允許空字串**，未知一律 null；`historical_reference` 的兩條規則做成 CHECK | Zod schema（Phase 2）必須照這份對齊 |
+| 10 | `source_links.source_id` 必填 | 這就是該連結的來源 |
+| 11 | `numeric(12,2)` 會把超過兩位小數的金額四捨五入 | 前端 Zod 需擋下超過兩位小數的輸入，以符合「不四捨五入原始金額」 |
+| 12 | 預設權限同時撤銷 PUBLIC 對新函式的 EXECUTE | 新增 public 函式時必須明確 grant；01 測試會檢查 |
+| 13 | `supabase/config.jsonc`（CLI 3.4.0 格式）：`auto_expose_new_tables = false`、`seed.enabled = false`、`auth.enable_signup = false` | 與遠端設定一致；本專案不使用登入 |
+
+Seed 寫入注意事項（`scripts/seed-apply.mjs`）：
+- `trips.source_id → sources` 與 `sources.trip_id → trips` 互相參照：先寫入不含 `source_id` 的 trip，sources 寫完後再更新 trip（trip 的 version 會是 2）。
+- `trip.json` 的 `year_is_assumed`、`locale` 沒有對應欄位：寫入 trip 的 `notes`（例如「年份 2027 為暫定」）。

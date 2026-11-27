@@ -171,7 +171,22 @@ Service Role Key 不需要使用；若日後需要，只能放在 GitHub Actions
 
 - **預設（Phase 1）**：DB 層 `BEFORE INSERT/UPDATE` trigger 檢查最近 1 分鐘的 `revisions` 筆數，超過門檻（預設 600）就拒絕匿名寫入。這是全站共用的上限，足以擋下腳本洗版，正常旅伴使用不會碰到。
 - **唯讀開關**：`app_settings.read_only = true` 時拒絕所有匿名寫入；維護者在 Supabase SQL Editor 切換，前端顯示「目前暫停編輯」。
+- **筆數上限的限制**：上限只計算未刪除的資料，有人可以「新增後立刻刪除」繞過，只剩全站每分鐘寫入節流擋著。發現這種情況就開啟唯讀開關。
 - **選做（只在真的遭到濫用時）**：建立 Supabase Edge Function 作為受控寫入 API，依 IP 限流，並收回 anon 對資料表的直接寫入權限。目前不實作。
+
+### 6.3.1 誤填個資的處理
+
+`revisions` 對所有人公開，且保存每次變更的完整舊資料。若有人誤填個人資料（電話、護照號碼…），只修改或刪除那筆資料**不夠**：舊值仍留在 `revisions`，任何人都還能用 `restore_revision()` 把它還原。處理步驟（維護者在 Supabase SQL Editor）：
+
+1. 開啟唯讀開關。
+2. 修正該筆資料。
+3. 刪除含該個資的 revisions：`delete from public.revisions where table_name = '<表>' and row_id = '<id>' and (old_data::text like '%<個資>%' or new_data::text like '%<個資>%');`
+4. 檢查 GitHub 上的每日備份是否也包含該個資；若有，需從 git 歷史移除。
+5. 關閉唯讀開關。
+
+### 6.3.2 Supabase Auth
+
+本專案不使用登入。遠端專案應關閉註冊（Authentication → Sign In / Providers → 關閉 Allow new users to sign up），本機 `supabase/config.jsonc` 已設定 `enable_signup = false`。即使有人註冊成功，`authenticated` 角色也沒有任何資料表權限。
 
 ### 6.4 公開性提醒
 
@@ -184,7 +199,7 @@ Service Role Key 不需要使用；若日後需要，只能放在 GitHub Actions
 |---|---|---|
 | `ci.yml` | PR、push | lint、typecheck、unit test、build、掃描 bundle 是否含高權限 key |
 | `deploy.yml` | push 到 `main`（排除 `backups/**`、`docs/**`、`data/**`、`documents/**`、`*.md`） | build → 掃描 bundle → 部署 GitHub Pages |
-| `migrate.yml` | push 到 `main` 且有 `supabase/migrations/**` 變更；或手動 | `supabase db push` |
+| `migrate.yml` | push 到 `main` 且有 `supabase/migrations/**` 變更；或手動 | 先在本機 Supabase 跑 migration 與 pgTAP 測試，通過後 `supabase db push --remote`。缺少 secrets 時自動跳過 |
 | `backup.yml` | 每日排程（UTC 18:00 = 台北 02:00）；或手動 | 匯出所有資料表 JSON + Storage 檔案清單，commit 到 `backups/` |
 | `restore.yml` | 只能手動，需輸入 commit SHA 並確認 | 用指定的備份完整還原資料 |
 

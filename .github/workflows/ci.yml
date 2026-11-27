@@ -36,3 +36,44 @@ jobs:
       - name: Scan bundle for privileged keys
         run: npm run check:bundle
       - run: npm run seed:validate
+
+  db:
+    # 本機 Supabase（Docker）：套用所有 migration、執行 pgTAP 測試、確認型別檔是最新的。
+    # 不連線到遠端專案。
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - uses: supabase/setup-cli@v1
+        with:
+          version: 3.4.0
+
+      - name: Start local Supabase
+        # pgTAP 只需要 Postgres、Storage（建立 storage schema）、Realtime 與 postgres-meta（產生型別）
+        run: supabase start -x studio,imgproxy,mailpit,edge-runtime,logflare,vector,supavisor
+
+      - name: Reset database (apply migrations)
+        run: supabase db reset
+
+      - name: Run pgTAP tests
+        run: supabase test db
+
+      - name: Check generated types are up to date
+        run: |
+          supabase gen types typescript --local > /tmp/database.types.ts
+          npx prettier --stdin-filepath src/data/database.types.ts < /tmp/database.types.ts > /tmp/database.types.formatted.ts
+          if ! diff -u src/data/database.types.ts /tmp/database.types.formatted.ts; then
+            echo "::error::src/data/database.types.ts 不是最新的，請執行 npm run db:types"
+            exit 1
+          fi
+
+      - name: Stop local Supabase
+        if: always()
+        run: supabase stop --no-backup

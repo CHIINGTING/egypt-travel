@@ -21,10 +21,10 @@ React + TypeScript + Vite · Tailwind + shadcn/ui · TanStack Query（IndexedDB 
 npm run dev               # 本機開發（需要 .env.local）
 npm run lint && npm run typecheck && npm test
 npm run build
-supabase start            # 本機 Supabase
-supabase db reset         # 重新套用 migrations + seed
-supabase test db          # pgTAP 測試
-supabase gen types typescript --local > src/data/database.types.ts
+npm run db:start          # 本機 Supabase（Docker；CLI 為專案套件，用 npx supabase）
+npm run db:reset          # 重新套用 migrations
+npm run db:test           # pgTAP 測試
+npm run db:types          # 產生 src/data/database.types.ts
 npm run seed:validate     # 驗證 data/seeds/（代碼、關聯、幣別、日期、單位、頁碼、隱私）
 npm run seed:apply        # Phase 1 之後提供；insert-only，必須先取得使用者確認
 npm run check:bundle      # build 後掃描 bundle 是否含高權限 key

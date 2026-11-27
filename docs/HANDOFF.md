@@ -14,6 +14,7 @@
 | CI workflow | ✅ 通過 |
 | Deploy to GitHub Pages workflow | ❌ 失敗：**GitHub Pages 尚未啟用**（404） |
 | Supabase 專案 | ✅ 已建立（ref `zpggpofzmvlcxhhmskia`），資料表尚未建立 |
+| Phase 1 migration（4 個）＋ pgTAP（396 tests） | ✅ 本機通過、已審查；**尚未套用到雲端**（等 Secrets） |
 | 私人檔案（SRC-001 PDF、原文摘錄、WhatsApp 聯絡方式） | ✅ 備份在 private repo `CHIINGTING/egypt-travel-private` |
 
 ## 2. 重灌後還原步驟
@@ -56,7 +57,13 @@ Database Password、Secret key、service_role **不記錄在這裡**，由維護
 3. **GitHub Actions 設定**（Settings → Secrets and variables → Actions）：
    - Variables：`VITE_SUPABASE_URL`、`VITE_SUPABASE_PUBLISHABLE_KEY`
    - Secrets：`SUPABASE_ACCESS_TOKEN`、`SUPABASE_DB_PASSWORD`、`SUPABASE_PROJECT_REF`
-4. 本機安裝 Supabase CLI（Phase 1 需要）。
+4. **Secrets 設定方式**（在自己的終端機執行，值不要貼到對話）：
+   - Database Password：Project Settings → Database → Reset database password → Generate，先存到密碼管理器。
+   - Access token：https://supabase.com/dashboard/account/tokens → Generate new token（`sbp_…`）。
+   - `gh secret set SUPABASE_DB_PASSWORD -R CHIINGTING/egypt-travel`、`gh secret set SUPABASE_ACCESS_TOKEN -R CHIINGTING/egypt-travel`
+   - 設好後，push 含 migration 變更的 commit（或手動執行 Migrate Supabase workflow）就會先測試、再套用到雲端。
+5. **關閉 Supabase Auth 註冊**：Authentication → Sign In / Providers → 關閉 Allow new users to sign up（本專案不使用登入）。
+6. 本機資料庫：Supabase CLI 已是專案套件（`npx supabase`），不需另外安裝；需要 Docker Desktop。`npm run db:start` 啟動、`npm run db:test` 測試、`npm run db:stop` 停止。
 
 ## 4. 待決定事項
 
