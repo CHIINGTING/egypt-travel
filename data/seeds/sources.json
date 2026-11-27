@@ -1,0 +1,64 @@
+{
+  "table": "sources",
+  "description": "資料來源。主辦人提供的主行程（SRC-000）與第三方參考資料（SRC-001…）分開管理。",
+  "records": [
+    {
+      "code": "SRC-000",
+      "kind": "organizer_itinerary",
+      "title": "主辦人提供的 18 天主行程",
+      "author": "行程主辦人",
+      "original_filename": null,
+      "published_at": "2026-11-27",
+      "imported_on": "2026-11-27",
+      "url": null,
+      "page_count": null,
+      "description": "主辦人於 2026-11-27 提供的需求：18 天主行程、旅遊區域、交通規劃、候選活動日期（04/05、04/06、04/08、04/11、04/13–15）、旅行必備主題與待補資訊清單。優先於所有參考資料。",
+      "verification_status": "verified",
+      "redistribution": "permitted",
+      "region_codes": [
+        "cairo",
+        "giza",
+        "black-white-desert",
+        "aswan",
+        "abu-simbel",
+        "kom-ombo",
+        "edfu",
+        "esna",
+        "luxor",
+        "hurghada",
+        "siwa",
+        "marsa-matruh"
+      ],
+      "status": "planned"
+    },
+    {
+      "code": "SRC-001",
+      "kind": "pdf",
+      "title": "埃及行程 2025年8月",
+      "author": "@ks__tw",
+      "original_filename": "埃及行程＠ks__tw (1).pdf",
+      "sha256": "f10000aa77487efcd6162373b6ef4779a99787ace9f96e4217851b2165bd5016",
+      "published_at": "2025-08",
+      "imported_on": "2026-11-27",
+      "url": null,
+      "page_count": 4,
+      "description": "第三方旅遊經驗 PDF（原行程 43 天）。歷史參考資料，不是我們的行程；價格為 2025 年 8 月作者實際比價、議價後的價格。",
+      "verification_status": "unverified",
+      "redistribution": "unknown",
+      "region_codes": [
+        "cairo",
+        "giza",
+        "aswan",
+        "kom-ombo",
+        "edfu",
+        "luxor",
+        "hurghada",
+        "siwa",
+        "sharm-el-sheikh",
+        "dahab"
+      ],
+      "status": "candidate",
+      "notes": "原始 PDF 只存放在本機 documents/references/，尚未確認可再散布，不 commit、不上傳到公開的 Storage。"
+    }
+  ]
+}

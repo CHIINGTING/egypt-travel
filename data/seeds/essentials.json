@@ -1,0 +1,152 @@
+{
+  "table": "essentials",
+  "description": "旅行必備資訊。SRC-001 的內容是 2025-08 的歷史經驗，出發前必須另外查證。",
+  "records": [
+    {
+      "code": "ess-visa",
+      "topic": "visa",
+      "title": "簽證",
+      "content": "作者 2025-08 於開羅機場辦理落地簽，USD 25。",
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "_review": [
+        "我們（台灣護照）目前的簽證資格、費用、入境規定必須另外查證"
+      ]
+    },
+    {
+      "code": "ess-sim",
+      "topic": "sim",
+      "title": "SIM 卡／eSIM",
+      "content": "作者在開羅機場購買 Vodafone（21GB／30 天）NT$296（2025-08）。",
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ess-currency-exchange",
+      "topic": "currency_exchange",
+      "title": "換匯",
+      "content": null,
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "ess-airport-transfer",
+      "topic": "airport_transfer",
+      "title": "機場接駁",
+      "content": "作者搭計程車從機場到舊開羅市區，約 220 埃鎊（2025-08，供參）。見交通 ref-taxi-cairo-airport-old-cairo。",
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ess-insurance",
+      "topic": "insurance",
+      "title": "旅遊保險",
+      "content": null,
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "需確認是否涵蓋水肺潛水"
+      ]
+    },
+    {
+      "code": "ess-transport-apps",
+      "topic": "transport_apps",
+      "title": "當地交通 App",
+      "content": "作者 2025-08 經驗：城市間主要搭 GoBus，可在網站或 App 訂票；開羅－亞斯文、錫瓦沒有 GoBus，直接在巴士站買票。InDrive 可以跟司機議價；Uber 為正常計費。錫瓦、沙姆沙伊赫、達哈布都不能用這兩個 App 叫車，建議遇到好司機就留聯絡方式。",
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ess-cash",
+      "topic": "cash",
+      "title": "現金",
+      "content": "作者建議：計程車大部分不能刷卡，多準備小額現金，以免司機以找不開為由多收錢。",
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ess-packing",
+      "topic": "packing",
+      "title": "打包清單",
+      "content": "作者建議搭河輪前先買好飲用水帶上船（酒水另計）。",
+      "status": "planned",
+      "verification_status": "unverified",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ]
+}

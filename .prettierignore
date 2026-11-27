@@ -1,0 +1,15 @@
+dist/
+coverage/
+node_modules/
+package-lock.json
+# 設計文件與資料由其他流程維護，不由 Prettier 改寫
+docs/
+data/
+data-import/
+documents/
+backups/
+.claude/
+CLAUDE.md
+*.pdf
+# 由其他人維護的腳本，避免 npm run format 改寫
+scripts/validate-seeds.mjs

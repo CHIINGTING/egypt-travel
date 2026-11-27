@@ -1,0 +1,754 @@
+{
+  "table": "checklist_items",
+  "description": "待補資訊與規劃任務。status = planned 表示待處理、done 表示完成。related 格式為 <table>:<code>。",
+  "records": [
+    {
+      "code": "chk-001",
+      "title": "國際去程航班：航空公司、航班號、抵達時間",
+      "category": "flight",
+      "kind": "missing_info",
+      "day_numbers": [
+        1
+      ],
+      "related": [
+        "transports:tr-d01-taipei-cairo-flight"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 1,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-002",
+      "title": "回程航班資訊",
+      "category": "flight",
+      "kind": "missing_info",
+      "day_numbers": [
+        18
+      ],
+      "related": [
+        "transports:tr-d18-cairo-taiwan-flight"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 2,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-003",
+      "title": "確認旅伴人數",
+      "category": "planning",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": [
+        "trips:egypt-2027"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 3,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-004",
+      "title": "黑白沙漠兩天一夜報價",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        3,
+        4
+      ],
+      "related": [
+        "activities:act-bwd-2d1n-tour"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 4,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-005",
+      "title": "確認黑白沙漠回程時間（暫定 04/04 回開羅）",
+      "category": "transport",
+      "kind": "missing_info",
+      "day_numbers": [
+        4
+      ],
+      "related": [
+        "transports:tr-d04-desert-cairo"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 5,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-006",
+      "title": "開羅 → 阿斯旺 國內線航班",
+      "category": "flight",
+      "kind": "missing_info",
+      "day_numbers": [
+        5
+      ],
+      "related": [
+        "transports:tr-d05-cairo-aswan-flight"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 6,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-007",
+      "title": "菲萊神廟門票價格",
+      "category": "ticket",
+      "kind": "missing_info",
+      "day_numbers": [
+        5
+      ],
+      "related": [
+        "attractions:attr-philae-temple"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 7,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-008",
+      "title": "努比亞村交通與活動價格",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        5
+      ],
+      "related": [
+        "attractions:attr-nubian-village"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 8,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-009",
+      "title": "風帆船夕陽航行報價",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        5
+      ],
+      "related": [
+        "activities:act-aswan-felucca"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 9,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-010",
+      "title": "阿布辛貝包車報價",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        6
+      ],
+      "related": [
+        "activities:act-abu-simbel-private-car",
+        "transports:tr-d06-aswan-abu-simbel"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 10,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-011",
+      "title": "阿斯旺 → 盧克索 包車（停三座神廟）報價",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        7
+      ],
+      "related": [
+        "transports:tr-d07-aswan-luxor-private-car"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 11,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-012",
+      "title": "康孟波神廟門票價格",
+      "category": "ticket",
+      "kind": "missing_info",
+      "day_numbers": [
+        7
+      ],
+      "related": [
+        "attractions:attr-kom-ombo-temple"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 12,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-013",
+      "title": "埃德富神廟門票價格",
+      "category": "ticket",
+      "kind": "missing_info",
+      "day_numbers": [
+        7
+      ],
+      "related": [
+        "attractions:attr-edfu-temple"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 13,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-014",
+      "title": "伊斯納神廟門票價格",
+      "category": "ticket",
+      "kind": "missing_info",
+      "day_numbers": [
+        7
+      ],
+      "related": [
+        "attractions:attr-esna-temple"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 14,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-015",
+      "title": "盧克索西岸詳細行程",
+      "category": "itinerary",
+      "kind": "missing_info",
+      "day_numbers": [
+        8
+      ],
+      "related": [
+        "itinerary_items:it-d08-west-bank"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 15,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-016",
+      "title": "盧克索東岸詳細行程",
+      "category": "itinerary",
+      "kind": "missing_info",
+      "day_numbers": [
+        9
+      ],
+      "related": [
+        "itinerary_items:it-d09-east-bank"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 16,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-017",
+      "title": "盧克索熱氣球報價",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        8
+      ],
+      "related": [
+        "activities:act-luxor-hot-air-balloon"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 17,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-018",
+      "title": "盧克索 → 胡爾加達 交通",
+      "category": "transport",
+      "kind": "missing_info",
+      "day_numbers": [
+        10
+      ],
+      "related": [
+        "transports:tr-d10-luxor-hurghada-ground"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 18,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-019",
+      "title": "胡爾加達水肺潛水兩支報價",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        10
+      ],
+      "related": [
+        "activities:act-hurghada-scuba-2-dives"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 19,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-020",
+      "title": "討論 04/11 胡爾加達海上行程",
+      "category": "itinerary",
+      "kind": "missing_info",
+      "day_numbers": [
+        11
+      ],
+      "related": [
+        "itinerary_items:it-d11-sea",
+        "activities:act-hurghada-dolphin-house"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 20,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-021",
+      "title": "胡爾加達 → 開羅 國內線航班",
+      "category": "flight",
+      "kind": "missing_info",
+      "day_numbers": [
+        12
+      ],
+      "related": [
+        "transports:tr-d12-hurghada-cairo-flight"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 21,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-022",
+      "title": "開羅機場 → West Bus 車站接駁",
+      "category": "transport",
+      "kind": "missing_info",
+      "day_numbers": [
+        12
+      ],
+      "related": [
+        "transports:tr-d12-cairo-siwa-west-bus"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 22,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-023",
+      "title": "West Bus 夜車時刻與票價",
+      "category": "transport",
+      "kind": "missing_info",
+      "day_numbers": [
+        12
+      ],
+      "related": [
+        "transports:tr-d12-cairo-siwa-west-bus"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 23,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-024",
+      "title": "錫瓦三天行程",
+      "category": "itinerary",
+      "kind": "missing_info",
+      "day_numbers": [
+        13,
+        14,
+        15
+      ],
+      "related": [
+        "activities:act-siwa-salt-lakes-sahara"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 24,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-025",
+      "title": "錫瓦住宿與交通報價",
+      "category": "quote",
+      "kind": "missing_info",
+      "day_numbers": [
+        13,
+        14,
+        15
+      ],
+      "related": [
+        "lodgings:lodge-siwa-dar-ismail"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 25,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-026",
+      "title": "錫瓦 → 開羅 回程交通",
+      "category": "transport",
+      "kind": "missing_info",
+      "day_numbers": [
+        15
+      ],
+      "related": [
+        "transports:tr-d15-siwa-cairo"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 26,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-027",
+      "title": "評估是否經過馬特魯（選擇性路線）",
+      "category": "transport",
+      "kind": "missing_info",
+      "day_numbers": [
+        15
+      ],
+      "related": [
+        "transports:tr-d15-siwa-marsa-matruh"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 27,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-028",
+      "title": "開羅行程規劃（04/02、04/16、04/17）",
+      "category": "itinerary",
+      "kind": "missing_info",
+      "day_numbers": [
+        2,
+        16,
+        17
+      ],
+      "related": [
+        "itinerary_items:it-d02-cairo-1",
+        "itinerary_items:it-d16-cairo-2",
+        "itinerary_items:it-d17-cairo-3"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 28,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-029",
+      "title": "安排每晚住宿",
+      "category": "lodging",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": null,
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 29,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-030",
+      "title": "查證目前的簽證與入境規定",
+      "category": "documents",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": [
+        "essentials:ess-visa"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 30,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-031",
+      "title": "旅遊保險（確認是否涵蓋潛水）",
+      "category": "documents",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": [
+        "essentials:ess-insurance"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 31,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-032",
+      "title": "SIM 卡／eSIM 方案",
+      "category": "documents",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": [
+        "essentials:ess-sim"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 32,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-033",
+      "title": "查詢目前匯率並更新匯率表",
+      "category": "budget",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": [
+        "essentials:ess-currency-exchange"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 33,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-034",
+      "title": "緊急聯絡資訊",
+      "category": "safety",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": null,
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 34,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-035",
+      "title": "確認 SRC-001 PDF 是否可再散布（決定能否上傳到網站）",
+      "category": "documents",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": [
+        "sources:SRC-001"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 35,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "chk-036",
+      "title": "確認 SRC-001 業者聯絡方式是否可公開（目前只存於本機）",
+      "category": "documents",
+      "kind": "missing_info",
+      "day_numbers": null,
+      "related": [
+        "vendors:vendor-monty",
+        "vendors:vendor-luxor-balloon",
+        "vendors:vendor-hurghada-dolphin-house",
+        "vendors:vendor-siwa-ali"
+      ],
+      "owner_name": null,
+      "due_date": null,
+      "status": "planned",
+      "sort_order": 36,
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ]
+    }
+  ]
+}

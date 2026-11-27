@@ -1,0 +1,133 @@
+{
+  "source": "SRC-001",
+  "description": "頁碼 → seed 紀錄代碼對照（不含原文）。SRC-001 可否再散布未知，逐頁原文摘錄只存於本機 private/extracted.json（gitignored）；各價格的簡短原文引用保留在 prices.json 的 original_text。",
+  "pages": [
+    {
+      "page": 1,
+      "record_codes": [
+        "sources:SRC-001",
+        "essentials:ess-transport-apps",
+        "transports:ref-super-jet-cairo-aswan",
+        "transports:tr-d12-cairo-siwa-west-bus",
+        "essentials:ess-cash",
+        "essentials:ess-visa",
+        "prices:price-visa-on-arrival",
+        "essentials:ess-sim",
+        "prices:price-vodafone-sim",
+        "transports:ref-taxi-cairo-airport-old-cairo",
+        "prices:price-taxi-cairo-airport-old-cairo",
+        "attractions:attr-khan-el-khalili",
+        "attractions:attr-egyptian-museum",
+        "attractions:attr-bab-zuwayla",
+        "attractions:attr-nile-starbucks",
+        "restaurants:rest-cairo-koshary-abou-tarek",
+        "restaurants:rest-cairo-ma-jia-noodles",
+        "lodgings:lodge-cairo-columbia-downtown",
+        "prices:price-lodge-columbia-downtown",
+        "transports:ref-taxi-old-cairo-giza",
+        "prices:price-taxi-old-cairo-giza"
+      ]
+    },
+    {
+      "page": 2,
+      "record_codes": [
+        "activities:act-giza-camel-ride",
+        "attractions:attr-giza-pyramids",
+        "prices:price-camel-1h",
+        "prices:price-camel-2h",
+        "prices:price-camel-3h",
+        "prices:price-camel-1h-usd",
+        "prices:price-camel-2h-usd",
+        "prices:price-camel-3h-usd",
+        "lodgings:lodge-giza-hassan-pyraminds",
+        "prices:price-lodge-hassan-pyraminds",
+        "transports:ref-super-jet-cairo-aswan",
+        "prices:price-super-jet-cairo-aswan",
+        "attractions:attr-abu-simbel-temples",
+        "activities:act-aswan-felucca",
+        "transports:ref-nile-cruise-aswan-luxor",
+        "restaurants:rest-aswan-abeer",
+        "lodgings:lodge-aswan-airbnb-apartment",
+        "prices:price-lodge-aswan-apartment",
+        "prices:price-nile-cruise-aswan-luxor",
+        "attractions:attr-kom-ombo-temple",
+        "attractions:attr-edfu-temple",
+        "attractions:attr-luxor-temple",
+        "attractions:attr-valley-of-the-kings",
+        "activities:act-luxor-hot-air-balloon",
+        "restaurants:rest-luxor-oasis-palace",
+        "lodgings:lodge-luxor-nile-place",
+        "lodgings:lodge-luxor-luxe-nest",
+        "prices:price-lodge-luxor-nile-place",
+        "prices:price-lodge-luxe-nest",
+        "transports:ref-gobus-luxor-hurghada",
+        "prices:price-gobus-luxor-hurghada"
+      ]
+    },
+    {
+      "page": 3,
+      "record_codes": [
+        "activities:act-hurghada-dolphin-house",
+        "restaurants:rest-hurghada-el-eskandrani",
+        "lodgings:lodge-hurghada-bayt-hassan-a12",
+        "prices:price-lodge-bayt-hassan-a12",
+        "transports:ref-gobus-hurghada-cairo",
+        "prices:price-gobus-hurghada-cairo",
+        "transports:tr-d12-cairo-siwa-west-bus",
+        "prices:price-west-bus-cairo-siwa",
+        "attractions:attr-siwa-salt-lakes",
+        "attractions:attr-cleopatras-spring",
+        "attractions:attr-shali-fortress",
+        "attractions:attr-siwa-sahara",
+        "lodgings:lodge-siwa-dar-ismail",
+        "prices:price-lodge-dar-ismail",
+        "transports:ref-west-bus-siwa-cairo",
+        "prices:price-west-bus-siwa-cairo",
+        "transports:ref-gobus-cairo-sharm",
+        "prices:price-gobus-cairo-sharm",
+        "activities:act-sharm-diving",
+        "attractions:attr-sharm-cliff-bar",
+        "restaurants:rest-sharm-safety-stop",
+        "lodgings:lodge-sharm-el-mayah",
+        "prices:price-lodge-sharm-el-mayah",
+        "transports:ref-gobus-sharm-dahab",
+        "prices:price-gobus-sharm-dahab",
+        "restaurants:rest-dahab-fresh-fish",
+        "lodgings:lodge-dahab-south-sinai-listing",
+        "prices:price-lodge-dahab-listing"
+      ]
+    },
+    {
+      "page": 4,
+      "record_codes": [
+        "prices:price-nile-cruise-aswan-luxor",
+        "essentials:ess-packing",
+        "activities:act-abu-simbel-private-car",
+        "prices:price-abu-simbel-001",
+        "activities:act-aswan-felucca",
+        "prices:price-felucca-001",
+        "vendors:vendor-monty",
+        "activities:act-luxor-hot-air-balloon",
+        "prices:price-hot-air-balloon-001",
+        "vendors:vendor-luxor-balloon",
+        "activities:act-hurghada-dolphin-house",
+        "prices:price-dolphin-house-001",
+        "vendors:vendor-hurghada-dolphin-house",
+        "activities:act-siwa-salt-lakes-sahara",
+        "prices:price-siwa-private-car-001",
+        "vendors:vendor-siwa-ali",
+        "sources:SRC-001"
+      ]
+    }
+  ],
+  "not_imported": [
+    {
+      "page": 3,
+      "reason": "生活型描述，未匯入為景點或活動"
+    },
+    {
+      "page": 3,
+      "reason": "不在行程內、無價格，未匯入"
+    }
+  ]
+}

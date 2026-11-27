@@ -1,0 +1,32 @@
+{
+  "table": "attractions",
+  "description": "景點。in_itinerary 由 itinerary_items 的連結推算，不另存欄位。只出現在 SRC-001 的景點維持 candidate，不指定日期。開放時間、門票、停留時間皆待查證（null）。",
+  "records": [
+    { "code": "attr-giza-pyramids", "name_zh": "吉薩金字塔", "name_en": "Giza Pyramids", "region_code": "giza", "status": "candidate", "notes": "SRC-001 作者在金字塔園區騎駱駝。主行程尚未指定日期（可能在開羅行程 1–3）。", "sources": [{ "source": "SRC-001", "pages": [2] }] },
+    { "code": "attr-khan-el-khalili", "name_zh": "哈利利市集", "name_en": "Khan el-Khalili", "region_code": "cairo", "status": "candidate", "sources": [{ "source": "SRC-001", "pages": [1] }] },
+    { "code": "attr-egyptian-museum", "name_zh": "開羅博物館", "name_en": "Egyptian Museum", "region_code": "cairo", "status": "candidate", "sources": [{ "source": "SRC-001", "pages": [1] }], "_review": ["PDF 只寫「開羅博物館」，無法確定是解放廣場的埃及博物館（Egyptian Museum）還是大埃及博物館（Grand Egyptian Museum）"] },
+    { "code": "attr-bab-zuwayla", "name_zh": "祖韋拉門", "name_en": "Bab Zuwayla", "region_code": "cairo", "status": "candidate", "sources": [{ "source": "SRC-001", "pages": [1] }], "_review": ["中文名「祖韋拉門」為譯名，PDF 原文只有 Bab Zuwayla"] },
+    { "code": "attr-nile-starbucks", "name_zh": "尼羅河畔 Starbucks", "name_en": null, "region_code": "cairo", "status": "candidate", "notes": "PDF 原文「尼羅河邊星巴克」，未指明分店。", "sources": [{ "source": "SRC-001", "pages": [1] }] },
+
+    { "code": "attr-black-desert", "name_zh": "黑沙漠", "name_en": "Black Desert", "region_code": "black-white-desert", "status": "planned", "notes": "屬於黑白沙漠兩天一夜行程。", "sources": [{ "source": "SRC-000" }] },
+    { "code": "attr-white-desert", "name_zh": "白沙漠", "name_en": "White Desert", "region_code": "black-white-desert", "status": "planned", "notes": "屬於黑白沙漠兩天一夜行程。", "sources": [{ "source": "SRC-000" }] },
+
+    { "code": "attr-philae-temple", "name_zh": "菲萊神廟", "name_en": "Philae Temple", "region_code": "aswan", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+    { "code": "attr-nubian-village", "name_zh": "努比亞村", "name_en": "Nubian Village", "region_code": "aswan", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+    { "code": "attr-abu-simbel-temples", "name_zh": "阿布辛貝神殿", "name_en": "Abu Simbel Temples", "region_code": "abu-simbel", "status": "planned", "sources": [{ "source": "SRC-000" }, { "source": "SRC-001", "pages": [2, 4] }] },
+
+    { "code": "attr-kom-ombo-temple", "name_zh": "康孟波雙神殿", "name_en": "Kom Ombo Temple", "region_code": "kom-ombo", "status": "planned", "sources": [{ "source": "SRC-000" }, { "source": "SRC-001", "pages": [2] }] },
+    { "code": "attr-edfu-temple", "name_zh": "埃德富神廟", "name_en": "Temple of Edfu", "region_code": "edfu", "status": "planned", "sources": [{ "source": "SRC-000" }, { "source": "SRC-001", "pages": [2] }] },
+    { "code": "attr-esna-temple", "name_zh": "伊斯納神廟", "name_en": "Temple of Esna", "region_code": "esna", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+    { "code": "attr-valley-of-the-kings", "name_zh": "帝王谷", "name_en": "Valley of the Kings", "region_code": "luxor", "status": "candidate", "notes": "位於西岸，可能排入 04/08 西岸行程，但主行程尚未指定。", "sources": [{ "source": "SRC-001", "pages": [2] }] },
+    { "code": "attr-luxor-temple", "name_zh": "路克索神廟", "name_en": "Luxor Temple", "region_code": "luxor", "status": "candidate", "notes": "位於東岸，可能排入 04/09 東岸行程，但主行程尚未指定。", "sources": [{ "source": "SRC-001", "pages": [2] }] },
+
+    { "code": "attr-siwa-salt-lakes", "name_zh": "鹽湖", "name_en": "Siwa Salt Lakes", "region_code": "siwa", "status": "candidate", "sources": [{ "source": "SRC-001", "pages": [3, 4] }] },
+    { "code": "attr-cleopatras-spring", "name_zh": "克莉奧佩特拉泉", "name_en": "Cleopatra's Spring", "region_code": "siwa", "status": "candidate", "sources": [{ "source": "SRC-001", "pages": [3, 4] }] },
+    { "code": "attr-shali-fortress", "name_zh": "沙利古堡", "name_en": "Shali Fortress", "region_code": "siwa", "status": "candidate", "sources": [{ "source": "SRC-001", "pages": [3, 4] }] },
+    { "code": "attr-siwa-sahara", "name_zh": "撒哈拉沙漠", "name_en": "Sahara Desert (Siwa)", "region_code": "siwa", "status": "candidate", "notes": "作者行程含滑沙與沙漠烤雞晚餐。", "sources": [{ "source": "SRC-001", "pages": [3, 4] }] },
+
+    { "code": "attr-sharm-cliff-bar", "name_zh": "懸崖酒吧", "name_en": null, "region_code": "sharm-el-sheikh", "status": "candidate", "notes": "僅供參考（不在行程中）。PDF 未提供店名。", "sources": [{ "source": "SRC-001", "pages": [3] }] }
+  ]
+}

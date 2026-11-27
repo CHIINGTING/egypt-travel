@@ -1,0 +1,267 @@
+{
+  "table": "activities",
+  "description": "活動、行程團、包車服務。candidate_days 為主辦人指定的候選日期（day_number），不會自動排入行程。included_attraction_codes 用於避免套裝行程與景點重複計價。",
+  "records": [
+    {
+      "code": "act-bwd-2d1n-tour",
+      "title": "黑白沙漠兩天一夜",
+      "kind": "desert_tour",
+      "region_code": "black-white-desert",
+      "vendor_code": null,
+      "duration_text": "兩天一夜",
+      "duration_minutes": null,
+      "candidate_days": [
+        3,
+        4
+      ],
+      "included_attraction_codes": [
+        "attr-black-desert",
+        "attr-white-desert"
+      ],
+      "includes": null,
+      "excludes": null,
+      "conditions": null,
+      "status": "planned",
+      "notes": "行程細節、住宿與報價尚未提供。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "業者、內容、過夜方式、報價皆未知；included_attraction_codes 為依名稱推定"
+      ]
+    },
+    {
+      "code": "act-giza-camel-ride",
+      "title": "金字塔騎駱駝",
+      "kind": "camel_ride",
+      "region_code": "giza",
+      "vendor_code": null,
+      "duration_text": "1／2／3 小時",
+      "duration_minutes": null,
+      "candidate_days": null,
+      "included_attraction_codes": [
+        "attr-giza-pyramids"
+      ],
+      "includes": "1 小時看 3 座、2 小時看 6 座、3 小時看 9 座金字塔",
+      "excludes": null,
+      "conditions": "作者稱為政府規定的均一價（2025-08），未經查證，不可當作現行官方價格。",
+      "status": "candidate",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "act-aswan-felucca",
+      "title": "尼羅河風帆船（看夕陽）",
+      "kind": "boat",
+      "region_code": "aswan",
+      "vendor_code": null,
+      "duration_text": "兩小時（作者 2025-08）",
+      "duration_minutes": 120,
+      "candidate_days": [
+        5
+      ],
+      "included_attraction_codes": null,
+      "includes": null,
+      "excludes": null,
+      "conditions": null,
+      "status": "planned",
+      "notes": "主行程 04/05「尼羅河帆船看夕陽」。偏好夕陽時段。 SRC-001 的業者 Monty 只連結在歷史價格上，尚未選定業者。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "act-abu-simbel-private-car",
+      "title": "阿布辛貝包車",
+      "kind": "private_car_tour",
+      "region_code": "abu-simbel",
+      "vendor_code": "vendor-monty",
+      "duration_text": "單程約 4 小時（作者 2025-08）",
+      "duration_minutes": null,
+      "candidate_days": [
+        6
+      ],
+      "included_attraction_codes": null,
+      "includes": null,
+      "excludes": null,
+      "conditions": "作者為七人包車。",
+      "status": "candidate",
+      "notes": "作者建議半夜出發、在車上睡，剛天亮抵達比較不熱。可作為 04/06 來回交通（tr-d06-aswan-abu-simbel）的方案。是否含門票未知，不可視為已涵蓋神殿門票。候選日期 04/06 由主辦人指定。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            4
+          ]
+        },
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "act-luxor-hot-air-balloon",
+      "title": "盧克索熱氣球",
+      "kind": "balloon",
+      "region_code": "luxor",
+      "vendor_code": "vendor-luxor-balloon",
+      "duration_text": null,
+      "duration_minutes": null,
+      "candidate_days": [
+        8
+      ],
+      "included_attraction_codes": null,
+      "includes": "住宿來回接送（作者 2025-08）",
+      "excludes": null,
+      "conditions": null,
+      "status": "candidate",
+      "notes": "選擇性活動。候選日期 04/08 由主辦人指定。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2,
+            4
+          ]
+        },
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "act-hurghada-scuba-2-dives",
+      "title": "紅海水肺潛水兩支",
+      "kind": "scuba_diving",
+      "region_code": "hurghada",
+      "vendor_code": null,
+      "duration_text": "下午",
+      "duration_minutes": null,
+      "candidate_days": [
+        10
+      ],
+      "included_attraction_codes": null,
+      "includes": null,
+      "excludes": null,
+      "conditions": null,
+      "status": "planned",
+      "notes": "主行程 04/10 下午。尚無報價；不可使用 Dolphin House 浮潛價格。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "潛水中心、報價、證照需求皆未知"
+      ]
+    },
+    {
+      "code": "act-hurghada-dolphin-house",
+      "title": "胡爾加達追海豚（Dolphin House）",
+      "kind": "snorkeling",
+      "region_code": "hurghada",
+      "vendor_code": "vendor-hurghada-dolphin-house",
+      "duration_text": null,
+      "duration_minutes": null,
+      "candidate_days": [
+        11
+      ],
+      "included_attraction_codes": null,
+      "includes": "浮潛裝備、午餐、飲料、住宿接送；出海追海豚、兩個浮潛點（作者 2025-08）",
+      "excludes": null,
+      "conditions": "作者描述：規定不穿救生衣也會游泳的人才可以跳下水追海豚。這是 2025 年該業者的條件，不是現行安全規範。",
+      "status": "candidate",
+      "notes": "浮潛行程，不是水肺潛水報價。04/11 海上行程待討論。PDF 另提到「免費沙發船」，意義不明。候選日期 04/11 由主辦人指定（待討論）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "act-siwa-salt-lakes-sahara",
+      "title": "錫瓦鹽湖＋撒哈拉沙漠包車",
+      "kind": "private_car_tour",
+      "region_code": "siwa",
+      "vendor_code": "vendor-siwa-ali",
+      "duration_text": null,
+      "duration_minutes": null,
+      "candidate_days": [
+        13,
+        14,
+        15
+      ],
+      "included_attraction_codes": [
+        "attr-siwa-salt-lakes",
+        "attr-cleopatras-spring",
+        "attr-shali-fortress",
+        "attr-siwa-sahara"
+      ],
+      "includes": "鹽湖、克莉奧佩特拉泉、沙利古堡、撒哈拉沙漠滑沙、沙漠烤雞晚餐（作者 2025-08）",
+      "excludes": null,
+      "conditions": "作者為兩人包車；行程內容可與 Ali 客製。",
+      "status": "candidate",
+      "notes": "報價涵蓋天數未知，不可假設涵蓋錫瓦三天。候選日期 04/13–04/15 由主辦人指定。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "SRC-000"
+        }
+      ]
+    },
+    {
+      "code": "act-sharm-diving",
+      "title": "沙姆沙伊赫潛水",
+      "kind": "scuba_diving",
+      "region_code": "sharm-el-sheikh",
+      "vendor_code": null,
+      "duration_text": null,
+      "duration_minutes": null,
+      "candidate_days": null,
+      "included_attraction_codes": null,
+      "includes": null,
+      "excludes": null,
+      "conditions": null,
+      "status": "candidate",
+      "notes": "僅供參考（不在行程中）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

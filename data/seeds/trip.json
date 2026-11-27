@@ -1,0 +1,25 @@
+{
+  "table": "trips",
+  "description": "旅程基本資料。年份 2027 為暫定，所有日期由 start_date 加上 day_number 推算，修改 start_date 即可整體平移。",
+  "records": [
+    {
+      "code": "egypt-2027",
+      "title": "埃及旅行 2027",
+      "destination": "埃及 Egypt",
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-18",
+      "year_is_assumed": true,
+      "departure_place": "台北 Taipei",
+      "departure_local_time": "19:40",
+      "departure_tz": "Asia/Taipei",
+      "timezone": "Africa/Cairo",
+      "base_currency": "TWD",
+      "supported_currencies": ["TWD", "EGP", "USD", "EUR"],
+      "travelers_count": null,
+      "locale": "zh-Hant-TW",
+      "status": "planned",
+      "sources": [{ "source": "SRC-000" }],
+      "_review": ["travelers_count：旅伴人數未定（TBD）"]
+    }
+  ]
+}

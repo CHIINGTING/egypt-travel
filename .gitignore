@@ -1,0 +1,31 @@
+# dependencies / build
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# env — 前端只允許 Publishable Key，仍不 commit 本機 .env
+.env
+.env.*
+!.env.example
+
+# 第三方原始文件：未確認可再散布前不得 commit
+/*.pdf
+documents/references/**
+!documents/references/README.md
+
+# 匯入用的私人資料（例如未授權公開的聯絡方式）
+data/imports/**/private/
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Phase 0 scaffold
+*.local

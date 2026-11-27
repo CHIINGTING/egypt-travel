@@ -1,0 +1,789 @@
+{
+  "table": "transports",
+  "description": "交通。plan_role：primary = 主行程；alternative = 可替代主行程某段的選項（alternative_to_code 指向被替代的主行程交通）；reference = 參考路線（不替代任何一段主行程交通，例如不在行程中的路線，或市區、機場接駁的參考價）。日期以 day_number 表示（D01 = 1）。未知欄位為 null，不推測。所有價格在 prices.json。",
+  "records": [
+    {
+      "code": "tr-d01-taipei-cairo-flight",
+      "mode": "flight",
+      "operator": null,
+      "service_number": null,
+      "from_place": "台北 Taipei",
+      "from_station": null,
+      "from_region_code": null,
+      "to_place": "開羅 Cairo",
+      "to_station": null,
+      "to_region_code": "cairo",
+      "depart_day": 1,
+      "depart_time": "19:40",
+      "depart_tz": "Asia/Taipei",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": true,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "國際航班。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "航空公司、航班號、轉機點、抵達日期與時間皆未知",
+        "is_overnight：依 19:40 起飛推定跨夜"
+      ]
+    },
+    {
+      "code": "tr-d03-cairo-desert",
+      "mode": null,
+      "operator": null,
+      "service_number": null,
+      "from_place": "開羅 Cairo",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "黑白沙漠",
+      "to_station": null,
+      "to_region_code": "black-white-desert",
+      "depart_day": 3,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 3,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "沙漠團／包車，待定（Desert tour / private vehicle, TBD）。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "交通方式、業者、出發時間未定"
+      ]
+    },
+    {
+      "code": "tr-d04-desert-cairo",
+      "mode": null,
+      "operator": null,
+      "service_number": null,
+      "from_place": "黑白沙漠",
+      "from_station": null,
+      "from_region_code": "black-white-desert",
+      "to_place": "開羅 Cairo",
+      "to_station": null,
+      "to_region_code": "cairo",
+      "depart_day": 4,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 4,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "tentative",
+      "notes": "暫定：因 04/05 由開羅搭機前往阿斯旺，推定 04/04 返回開羅。待確認。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "返回日期為推定，交通方式與時間未定"
+      ]
+    },
+    {
+      "code": "tr-d05-cairo-aswan-flight",
+      "mode": "flight",
+      "operator": null,
+      "service_number": null,
+      "from_place": "開羅 Cairo",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "阿斯旺 Aswan",
+      "to_station": null,
+      "to_region_code": "aswan",
+      "depart_day": 5,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 5,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "國內線。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "航空公司、航班、時間未定"
+      ]
+    },
+    {
+      "code": "tr-d06-aswan-abu-simbel",
+      "mode": null,
+      "operator": null,
+      "service_number": null,
+      "from_place": "阿斯旺 Aswan",
+      "from_station": null,
+      "from_region_code": "aswan",
+      "to_place": "阿布辛貝 Abu Simbel",
+      "to_station": null,
+      "to_region_code": "abu-simbel",
+      "depart_day": 6,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 6,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": true,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "來回交通，待定。候選方案：activities 的 act-abu-simbel-private-car（SRC-001 歷史報價）。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "交通方式、業者、時間未定"
+      ]
+    },
+    {
+      "code": "tr-d07-aswan-luxor-private-car",
+      "mode": "private_car",
+      "operator": null,
+      "service_number": null,
+      "from_place": "阿斯旺 Aswan",
+      "from_station": null,
+      "from_region_code": "aswan",
+      "to_place": "盧克索 Luxor",
+      "to_station": null,
+      "to_region_code": "luxor",
+      "depart_day": 7,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 7,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": [
+        "康孟波雙神殿 Kom Ombo Temple",
+        "埃德富神廟 Temple of Edfu",
+        "伊斯納神廟 Temple of Esna"
+      ],
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "長途包車，沿途停三座神廟。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "包車業者與報價未定"
+      ]
+    },
+    {
+      "code": "tr-d10-luxor-hurghada-ground",
+      "mode": null,
+      "operator": null,
+      "service_number": null,
+      "from_place": "盧克索 Luxor",
+      "from_station": null,
+      "from_region_code": "luxor",
+      "to_place": "胡爾加達 Hurghada",
+      "to_station": null,
+      "to_region_code": "hurghada",
+      "depart_day": 10,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 10,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "陸路（長途拉車），方式待定。需在下午潛水前抵達。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "陸路方式（巴士／包車）未定，出發與抵達時間未定"
+      ]
+    },
+    {
+      "code": "tr-d12-hurghada-cairo-flight",
+      "mode": "flight",
+      "operator": null,
+      "service_number": null,
+      "from_place": "胡爾加達 Hurghada",
+      "from_station": null,
+      "from_region_code": "hurghada",
+      "to_place": "開羅 Cairo",
+      "to_station": null,
+      "to_region_code": "cairo",
+      "depart_day": 12,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 12,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "國內線。注意 04/10 潛水後的禁飛間隔。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "航空公司、航班、時間未定"
+      ]
+    },
+    {
+      "code": "tr-d12-cairo-siwa-west-bus",
+      "mode": "bus",
+      "operator": "West Bus",
+      "service_number": null,
+      "from_place": "開羅 Cairo",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "錫瓦 Siwa",
+      "to_station": null,
+      "to_region_code": "siwa",
+      "depart_day": 12,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": 13,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": true,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "夜車。SRC-001 作者也是搭 West Bus 前往錫瓦，並在巴士站直接買票（2025-08）。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        },
+        {
+          "source": "SRC-001",
+          "pages": [
+            1,
+            3
+          ]
+        }
+      ],
+      "_review": [
+        "發車站、發車與抵達時間未定；需安排開羅機場 → West Bus 車站的接駁"
+      ]
+    },
+    {
+      "code": "tr-d15-siwa-cairo",
+      "mode": null,
+      "operator": null,
+      "service_number": null,
+      "from_place": "錫瓦 Siwa",
+      "from_station": null,
+      "from_region_code": "siwa",
+      "to_place": "開羅 Cairo",
+      "to_station": null,
+      "to_region_code": "cairo",
+      "depart_day": 15,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "晚間返回開羅。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "交通方式、抵達日期與時間未定；是否為夜車未定"
+      ]
+    },
+    {
+      "code": "tr-d15-siwa-marsa-matruh",
+      "mode": null,
+      "operator": null,
+      "service_number": null,
+      "from_place": "錫瓦 Siwa",
+      "from_station": null,
+      "from_region_code": "siwa",
+      "to_place": "馬特魯 Marsa Matruh",
+      "to_station": null,
+      "to_region_code": "marsa-matruh",
+      "depart_day": 15,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "alternative",
+      "alternative_to_code": "tr-d15-siwa-cairo",
+      "status": "tentative",
+      "notes": "選擇性替代路線：視情況經過馬特魯再回開羅。不是已確認的目的地。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "是否採用未定；馬特魯 → 開羅段未建立"
+      ]
+    },
+    {
+      "code": "tr-d18-cairo-taiwan-flight",
+      "mode": "flight",
+      "operator": null,
+      "service_number": null,
+      "from_place": "開羅 Cairo",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "台灣 Taiwan",
+      "to_station": null,
+      "to_region_code": null,
+      "depart_day": 18,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Asia/Taipei",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "primary",
+      "status": "planned",
+      "notes": "回程航班，細節待定。",
+      "sources": [
+        {
+          "source": "SRC-000"
+        }
+      ],
+      "_review": [
+        "航空公司、航班、起飛與抵達時間未知；若為 04/17 深夜或 04/18 凌晨起飛，04/17 住宿需求會不同"
+      ]
+    },
+    {
+      "code": "ref-taxi-cairo-airport-old-cairo",
+      "mode": "taxi",
+      "operator": null,
+      "service_number": null,
+      "from_place": "開羅機場",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "舊開羅市區",
+      "to_station": null,
+      "to_region_code": "cairo",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "reference",
+      "status": "candidate",
+      "notes": "機場接駁選項（作者 2025-08 經驗）。計程車大多不能刷卡，建議準備小額現金。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-taxi-old-cairo-giza",
+      "mode": "taxi",
+      "operator": null,
+      "service_number": null,
+      "from_place": "舊開羅市區",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "吉薩",
+      "to_station": null,
+      "to_region_code": "giza",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": false,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "reference",
+      "status": "candidate",
+      "notes": "市區移動選項（作者 2025-08 經驗）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-super-jet-cairo-aswan",
+      "mode": "bus",
+      "operator": "Super Jet",
+      "service_number": null,
+      "from_place": "開羅 Cairo",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "阿斯旺 Aswan",
+      "to_station": null,
+      "to_region_code": "aswan",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "alternative",
+      "alternative_to_code": "tr-d05-cairo-aswan-flight",
+      "status": "candidate",
+      "notes": "主行程為國內線航班，此巴士僅為替代選項。作者稱開羅－亞斯文沒有 GoBus，直接在巴士站買票（2025-08）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-nile-cruise-aswan-luxor",
+      "mode": "cruise",
+      "operator": null,
+      "service_number": null,
+      "from_place": "阿斯旺 Aswan",
+      "from_station": null,
+      "from_region_code": "aswan",
+      "to_place": "盧克索 Luxor",
+      "to_station": null,
+      "to_region_code": "luxor",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "duration_text": "三天兩夜",
+      "is_round_trip": false,
+      "is_overnight": true,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": [
+        "Temple of Kom Ombo",
+        "Temple of Edfu"
+      ],
+      "booking_url": null,
+      "vendor_code": "vendor-monty",
+      "plan_role": "alternative",
+      "alternative_to_code": "tr-d07-aswan-luxor-private-car",
+      "status": "candidate",
+      "notes": "替代選項，不取代 04/07 長途包車。三天兩夜會改變 04/05–04/07 的安排；途中不停伊斯納。同時具交通與住宿性質，價格只記在本筆，避免與住宿重複計算。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-gobus-luxor-hurghada",
+      "mode": "bus",
+      "operator": "GoBus",
+      "service_number": null,
+      "from_place": "盧克索 Luxor",
+      "from_station": null,
+      "from_region_code": "luxor",
+      "to_place": "胡爾加達 Hurghada",
+      "to_station": null,
+      "to_region_code": "hurghada",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "alternative",
+      "alternative_to_code": "tr-d10-luxor-hurghada-ground",
+      "status": "candidate",
+      "notes": "04/10 陸路的候選方式。GoBus 可在網站或 App 訂票（作者 2025-08 經驗）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-gobus-hurghada-cairo",
+      "mode": "bus",
+      "operator": "GoBus",
+      "service_number": null,
+      "from_place": "胡爾加達 Hurghada",
+      "from_station": null,
+      "from_region_code": "hurghada",
+      "to_place": "開羅 Cairo",
+      "to_station": null,
+      "to_region_code": "cairo",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "alternative",
+      "alternative_to_code": "tr-d12-hurghada-cairo-flight",
+      "status": "candidate",
+      "notes": "主行程為國內線航班，此巴士僅為替代選項。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-west-bus-siwa-cairo",
+      "mode": "bus",
+      "operator": "West Bus",
+      "service_number": null,
+      "from_place": "錫瓦 Siwa",
+      "from_station": null,
+      "from_region_code": "siwa",
+      "to_place": "開羅 Cairo",
+      "to_station": null,
+      "to_region_code": "cairo",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "alternative",
+      "alternative_to_code": "tr-d15-siwa-cairo",
+      "status": "candidate",
+      "notes": "04/15 返回開羅的候選方式。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-gobus-cairo-sharm",
+      "mode": "bus",
+      "operator": "GoBus",
+      "service_number": null,
+      "from_place": "開羅 Cairo",
+      "from_station": null,
+      "from_region_code": "cairo",
+      "to_place": "沙姆沙伊赫 Sharm El Sheikh",
+      "to_station": null,
+      "to_region_code": "sharm-el-sheikh",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "reference",
+      "status": "candidate",
+      "notes": "僅供參考：不在我們的行程中。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ref-gobus-sharm-dahab",
+      "mode": "bus",
+      "operator": "GoBus",
+      "service_number": null,
+      "from_place": "沙姆沙伊赫 Sharm El Sheikh",
+      "from_station": null,
+      "from_region_code": "sharm-el-sheikh",
+      "to_place": "達哈布 Dahab",
+      "to_station": null,
+      "to_region_code": "dahab",
+      "depart_day": null,
+      "depart_time": null,
+      "depart_tz": "Africa/Cairo",
+      "arrive_day": null,
+      "arrive_time": null,
+      "arrive_tz": "Africa/Cairo",
+      "duration_minutes": null,
+      "is_round_trip": false,
+      "is_overnight": null,
+      "ticket_class": null,
+      "luggage_allowance": null,
+      "intermediate_stops": null,
+      "booking_url": null,
+      "plan_role": "reference",
+      "status": "candidate",
+      "notes": "僅供參考：不在我們的行程中。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}

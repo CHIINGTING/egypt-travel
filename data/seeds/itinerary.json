@@ -1,0 +1,71 @@
+{
+  "description": "主行程基準（SRC-000）。days.location_label 與 days.plan_text 保留主辦人原文；itinerary_items 由原文拆分，title 盡量沿用原文用字。日期 = trip.start_date + day_number - 1。PDF 的候選活動不在此檔，請見 activities.json 的 candidate_days。",
+  "tables": {
+    "days": [
+      { "code": "D01", "day_number": 1, "location_label": "台北 Taipei", "plan_text": "19:40 台北起飛", "night_plan": "in_flight", "status": "planned", "sources": [{ "source": "SRC-000" }], "_review": ["night_plan：依 19:40 起飛推定當晚在機上，抵達時間未知"] },
+      { "code": "D02", "day_number": 2, "location_label": "開羅 Cairo", "plan_text": "開羅行程 1", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D03", "day_number": 3, "location_label": "黑白沙漠", "plan_text": "黑白沙漠 D1", "night_plan": null, "status": "planned", "sources": [{ "source": "SRC-000" }], "_review": ["night_plan：沙漠過夜方式（露營／團體住宿）未知"] },
+      { "code": "D04", "day_number": 4, "location_label": "黑白沙漠", "plan_text": "黑白沙漠 D2", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }], "_review": ["night_plan：假設當晚回開羅住宿（因 04/05 由開羅搭機），待確認"] },
+      { "code": "D05", "day_number": 5, "location_label": "阿斯旺 Aswan", "plan_text": "搭機前往阿斯旺、菲萊神廟、努比亞村、尼羅河帆船看夕陽", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D06", "day_number": 6, "location_label": "阿斯旺 Aswan", "plan_text": "阿布辛貝神殿一日遊", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D07", "day_number": 7, "location_label": "阿斯旺 → 盧克索", "plan_text": "長途包車、康孟波雙神殿、埃德富神廟、伊斯納神廟", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D08", "day_number": 8, "location_label": "盧克索 Luxor", "plan_text": "西岸行程", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D09", "day_number": 9, "location_label": "盧克索 Luxor", "plan_text": "東岸行程", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D10", "day_number": 10, "location_label": "盧克索 → 胡爾加達", "plan_text": "長途拉車、下午水肺潛水兩支", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D11", "day_number": 11, "location_label": "胡爾加達 Hurghada", "plan_text": "海上行程，待討論", "night_plan": "lodging", "status": "tentative", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D12", "day_number": 12, "location_label": "胡爾加達 → 開羅 → 錫瓦", "plan_text": "搭機返回開羅，晚上搭乘 West Bus 前往錫瓦", "night_plan": "overnight_transport", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D13", "day_number": 13, "location_label": "錫瓦 Siwa", "plan_text": "錫瓦 D1", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D14", "day_number": 14, "location_label": "錫瓦 Siwa", "plan_text": "錫瓦 D2", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D15", "day_number": 15, "location_label": "錫瓦 Siwa", "plan_text": "錫瓦 D3，晚間返回開羅，視情況決定是否經過馬特魯", "night_plan": null, "status": "planned", "sources": [{ "source": "SRC-000" }], "_review": ["night_plan：晚間出發，是否在車上過夜、何時抵達開羅未知"] },
+      { "code": "D16", "day_number": 16, "location_label": "開羅 Cairo", "plan_text": "開羅行程 2", "night_plan": "lodging", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "D17", "day_number": 17, "location_label": "開羅 Cairo", "plan_text": "開羅行程 3", "night_plan": null, "status": "planned", "sources": [{ "source": "SRC-000" }], "_review": ["night_plan：回程航班時間未知，04/17 晚上是否需要住宿待航班確定"] },
+      { "code": "D18", "day_number": 18, "location_label": "返程", "plan_text": "快樂回家", "night_plan": "none", "status": "planned", "sources": [{ "source": "SRC-000" }] }
+    ],
+    "itinerary_items": [
+      { "code": "it-d01-depart", "day_code": "D01", "sort_order": 1, "kind": "transport", "title": "19:40 台北起飛", "start_time": "19:40", "transport_code": "tr-d01-taipei-cairo-flight", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d02-cairo-1", "day_code": "D02", "sort_order": 1, "kind": "activity", "title": "開羅行程 1", "region_code": "cairo", "plan_role": "primary", "status": "planned", "notes": "細節待規劃。", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d03-to-desert", "day_code": "D03", "sort_order": 1, "kind": "transport", "title": "開羅 → 黑白沙漠（沙漠團／包車，待定）", "transport_code": "tr-d03-cairo-desert", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d03-desert-1", "day_code": "D03", "sort_order": 2, "kind": "activity", "title": "黑白沙漠 D1", "region_code": "black-white-desert", "activity_code": "act-bwd-2d1n-tour", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d04-desert-2", "day_code": "D04", "sort_order": 1, "kind": "activity", "title": "黑白沙漠 D2", "region_code": "black-white-desert", "activity_code": "act-bwd-2d1n-tour", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d04-to-cairo", "day_code": "D04", "sort_order": 2, "kind": "transport", "title": "黑白沙漠 → 開羅（暫定，待確認）", "transport_code": "tr-d04-desert-cairo", "plan_role": "primary", "status": "tentative", "notes": "依隔天由開羅搭機推定當天返回開羅，尚待確認。", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d05-flight", "day_code": "D05", "sort_order": 1, "kind": "transport", "title": "搭機前往阿斯旺", "transport_code": "tr-d05-cairo-aswan-flight", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d05-philae", "day_code": "D05", "sort_order": 2, "kind": "activity", "title": "菲萊神廟", "region_code": "aswan", "attraction_code": "attr-philae-temple", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d05-nubian", "day_code": "D05", "sort_order": 3, "kind": "activity", "title": "努比亞村", "region_code": "aswan", "attraction_code": "attr-nubian-village", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d05-felucca", "day_code": "D05", "sort_order": 4, "kind": "activity", "title": "尼羅河帆船看夕陽", "region_code": "aswan", "activity_code": "act-aswan-felucca", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d06-abu-simbel", "day_code": "D06", "sort_order": 1, "kind": "activity", "title": "阿布辛貝神殿一日遊", "region_code": "abu-simbel", "attraction_code": "attr-abu-simbel-temples", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d06-transport", "day_code": "D06", "sort_order": 2, "kind": "transport", "title": "阿斯旺 ⇄ 阿布辛貝 來回交通（待定）", "transport_code": "tr-d06-aswan-abu-simbel", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d07-private-car", "day_code": "D07", "sort_order": 1, "kind": "transport", "title": "長途包車", "transport_code": "tr-d07-aswan-luxor-private-car", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d07-kom-ombo", "day_code": "D07", "sort_order": 2, "kind": "activity", "title": "康孟波雙神殿", "region_code": "kom-ombo", "attraction_code": "attr-kom-ombo-temple", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d07-edfu", "day_code": "D07", "sort_order": 3, "kind": "activity", "title": "埃德富神廟", "region_code": "edfu", "attraction_code": "attr-edfu-temple", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d07-esna", "day_code": "D07", "sort_order": 4, "kind": "activity", "title": "伊斯納神廟", "region_code": "esna", "attraction_code": "attr-esna-temple", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d08-west-bank", "day_code": "D08", "sort_order": 1, "kind": "activity", "title": "西岸行程", "region_code": "luxor", "plan_role": "primary", "status": "planned", "notes": "細節待規劃。", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d09-east-bank", "day_code": "D09", "sort_order": 1, "kind": "activity", "title": "東岸行程", "region_code": "luxor", "plan_role": "primary", "status": "planned", "notes": "細節待規劃。", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d10-ground", "day_code": "D10", "sort_order": 1, "kind": "transport", "title": "長途拉車", "transport_code": "tr-d10-luxor-hurghada-ground", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d10-scuba", "day_code": "D10", "sort_order": 2, "kind": "activity", "title": "下午水肺潛水兩支", "region_code": "hurghada", "activity_code": "act-hurghada-scuba-2-dives", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d11-sea", "day_code": "D11", "sort_order": 1, "kind": "activity", "title": "海上行程，待討論", "region_code": "hurghada", "plan_role": "primary", "status": "tentative", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d12-flight", "day_code": "D12", "sort_order": 1, "kind": "transport", "title": "搭機返回開羅", "transport_code": "tr-d12-hurghada-cairo-flight", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d12-west-bus", "day_code": "D12", "sort_order": 2, "kind": "transport", "title": "晚上搭乘 West Bus 前往錫瓦", "transport_code": "tr-d12-cairo-siwa-west-bus", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d13-siwa-1", "day_code": "D13", "sort_order": 1, "kind": "activity", "title": "錫瓦 D1", "region_code": "siwa", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d14-siwa-2", "day_code": "D14", "sort_order": 1, "kind": "activity", "title": "錫瓦 D2", "region_code": "siwa", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d15-siwa-3", "day_code": "D15", "sort_order": 1, "kind": "activity", "title": "錫瓦 D3", "region_code": "siwa", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d15-to-cairo", "day_code": "D15", "sort_order": 2, "kind": "transport", "title": "晚間返回開羅", "transport_code": "tr-d15-siwa-cairo", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d15-via-matruh", "day_code": "D15", "sort_order": 3, "kind": "transport", "title": "視情況決定是否經過馬特魯", "transport_code": "tr-d15-siwa-marsa-matruh", "plan_role": "alternative", "alternative_to_code": "it-d15-to-cairo", "status": "tentative", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d16-cairo-2", "day_code": "D16", "sort_order": 1, "kind": "activity", "title": "開羅行程 2", "region_code": "cairo", "plan_role": "primary", "status": "planned", "notes": "細節待規劃。", "sources": [{ "source": "SRC-000" }] },
+      { "code": "it-d17-cairo-3", "day_code": "D17", "sort_order": 1, "kind": "activity", "title": "開羅行程 3", "region_code": "cairo", "plan_role": "primary", "status": "planned", "notes": "細節待規劃。", "sources": [{ "source": "SRC-000" }] },
+
+      { "code": "it-d18-home", "day_code": "D18", "sort_order": 1, "kind": "transport", "title": "快樂回家", "transport_code": "tr-d18-cairo-taiwan-flight", "plan_role": "primary", "status": "planned", "sources": [{ "source": "SRC-000" }] }
+    ]
+  }
+}

@@ -1,0 +1,1018 @@
+{
+  "table": "prices",
+  "description": "價格紀錄。同一項目可有多筆（歷史參考、估價、最新報價、議價、官方票價、實付）。SRC-001 全部為 2025-08 的 historical_reference、未查證，不得視為 2027 年價格，也不會自動計入實際支出。equivalent_of_code 表示同一價格的另一幣別寫法，預算只計算其中一筆。",
+  "records": [
+    {
+      "code": "price-taxi-cairo-airport-old-cairo",
+      "transport_code": "ref-taxi-cairo-airport-old-cairo",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 220,
+      "currency": "EGP",
+      "unit": "per_ride",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "約略價格（供參）",
+      "includes": null,
+      "excludes": null,
+      "original_text": "交通：計程車（機場-舊開羅市區），約220埃鎊(供參)",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "_review": [
+        "unit：PDF 未寫單位，依「計程車一趟」推定為 per_ride"
+      ]
+    },
+    {
+      "code": "price-taxi-old-cairo-giza",
+      "transport_code": "ref-taxi-old-cairo-giza",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 220,
+      "currency": "EGP",
+      "unit": "per_ride",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "約略價格（供參）",
+      "includes": null,
+      "excludes": null,
+      "original_text": "交通：計程車（舊開羅市區-吉薩），約220埃鎊(供參)",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "_review": [
+        "unit：PDF 未寫單位，依「計程車一趟」推定為 per_ride"
+      ]
+    },
+    {
+      "code": "price-super-jet-cairo-aswan",
+      "transport_code": "ref-super-jet-cairo-aswan",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 405,
+      "currency": "TWD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "交通：巴士 Super Jet (開羅-亞斯文) NT$405/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": "作者以新台幣記錄，當地實際以埃鎊付款；原始埃鎊金額未知。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-nile-cruise-aswan-luxor",
+      "transport_code": "ref-nile-cruise-aswan-luxor",
+      "vendor_code": "vendor-monty",
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 50,
+      "currency": "USD",
+      "unit": "per_person_night",
+      "group_size": null,
+      "quantity": 2,
+      "conditions": "雙人房；河輪是算人頭的，不是算房間的；三天兩夜",
+      "includes": "三餐吃到飽、下午茶、晚會",
+      "excludes": "酒水",
+      "original_text": "雙人房一人一晚50美金，含三餐吃到飽+下午茶＋晚會",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": "作者建議上船前先買好飲用水。同時涵蓋交通與兩晚住宿，不可再另計住宿。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-gobus-luxor-hurghada",
+      "transport_code": "ref-gobus-luxor-hurghada",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 246,
+      "currency": "TWD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "交通：巴士 Gobus（路克索-胡爾加達）NT$246/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-gobus-hurghada-cairo",
+      "transport_code": "ref-gobus-hurghada-cairo",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 262,
+      "currency": "TWD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "巴士Gobus（胡爾加達－開羅），NT$262/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-west-bus-cairo-siwa",
+      "transport_code": "tr-d12-cairo-siwa-west-bus",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 294,
+      "currency": "TWD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "巴士Ｗest Bus (開羅-錫瓦)，NT$294/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": "直接連到主行程 04/12 夜車，不另建重複的交通紀錄。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-west-bus-siwa-cairo",
+      "transport_code": "ref-west-bus-siwa-cairo",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 294,
+      "currency": "TWD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "巴士West Bus (錫瓦-開羅)，NT$294/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-gobus-cairo-sharm",
+      "transport_code": "ref-gobus-cairo-sharm",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 346,
+      "currency": "TWD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "巴士Gobus（開羅-沙姆沙伊赫)，NT$346/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-gobus-sharm-dahab",
+      "transport_code": "ref-gobus-sharm-dahab",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 145,
+      "currency": "TWD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "交通：巴士Gobus (沙姆沙伊赫-達哈布)，NT$145/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-columbia-downtown",
+      "lodging_code": "lodge-cairo-columbia-downtown",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 421,
+      "currency": "TWD",
+      "unit": "per_room_night",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "每晚平均",
+      "includes": "早餐",
+      "excludes": null,
+      "original_text": "住宿：Agoda- Columbia downtown cairo (附早餐)，每晚平均 NT$421/間",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-hassan-pyraminds",
+      "lodging_code": "lodge-giza-hassan-pyraminds",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 333,
+      "currency": "TWD",
+      "unit": "per_room_night",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "每晚平均",
+      "includes": "早餐",
+      "excludes": null,
+      "original_text": "住宿：Hassan Pyraminds Hotel (附早餐) ，每晚平均 NT$333/間",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-aswan-apartment",
+      "lodging_code": "lodge-aswan-airbnb-apartment",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 233,
+      "currency": "TWD",
+      "unit": "per_person_night",
+      "group_size": 7,
+      "quantity": null,
+      "conditions": "7 人平分；每晚平均",
+      "includes": null,
+      "excludes": null,
+      "original_text": "住宿：Airbnb的一間自用公寓，沒有名稱，7人平分，每晚平均 NT$233/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": "人數不同時每人價格會改變；推算整間約 NT$1,631/晚（233×7，非原文）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-luxor-nile-place",
+      "lodging_code": "lodge-luxor-nile-place",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 240,
+      "currency": "TWD",
+      "unit": "per_person_night",
+      "group_size": 7,
+      "quantity": null,
+      "conditions": "7 人平分；每晚平均",
+      "includes": null,
+      "excludes": null,
+      "original_text": "Luxor Nile Place，7人平分，每晚平均 NT$240/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": "推算整間約 NT$1,680/晚（240×7，非原文）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-luxe-nest",
+      "lodging_code": "lodge-luxor-luxe-nest",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 258,
+      "currency": "TWD",
+      "unit": "per_person_night",
+      "group_size": 4,
+      "quantity": null,
+      "conditions": "4 人平分；每晚平均",
+      "includes": null,
+      "excludes": null,
+      "original_text": "Luxe Nest Guest House，4人平分，每晚平均 NT$258/人",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": "推算整間約 NT$1,032/晚（258×4，非原文）。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-bayt-hassan-a12",
+      "lodging_code": "lodge-hurghada-bayt-hassan-a12",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 700,
+      "currency": "TWD",
+      "unit": "per_room_night",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "每晚平均",
+      "includes": null,
+      "excludes": null,
+      "original_text": "住宿：Booking- Bayt Hassan A12 （推房間很新很乾淨），每晚平均 NT$700/間",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-dar-ismail",
+      "lodging_code": "lodge-siwa-dar-ismail",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 404,
+      "currency": "TWD",
+      "unit": "per_room_night",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "每晚平均",
+      "includes": null,
+      "excludes": null,
+      "original_text": "住宿：Agoda- Dar Ismail Siwa，每晚平均 NT$404/間",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-sharm-el-mayah",
+      "lodging_code": "lodge-sharm-el-mayah",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 740,
+      "currency": "TWD",
+      "unit": "per_room_night",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "每晚平均",
+      "includes": null,
+      "excludes": null,
+      "original_text": "住宿：Airbnb- SHARM EL MAYAH，每晚平均 NT$740/間",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-lodge-dahab-listing",
+      "lodging_code": "lodge-dahab-south-sinai-listing",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 448,
+      "currency": "TWD",
+      "unit": "per_room_night",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "每晚平均",
+      "includes": null,
+      "excludes": null,
+      "original_text": "住宿：Airbnb- South Sinai Governorate，每晚平均 NT$448/間",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-camel-1h",
+      "activity_code": "act-giza-camel-ride",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": "1 小時（3 座金字塔）",
+      "amount": 500,
+      "currency": "EGP",
+      "unit": "unknown",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "作者稱為政府規定的均一價，未查證",
+      "includes": null,
+      "excludes": null,
+      "original_text": "一小時，看三座金字塔，500埃鎊，10美",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "_review": [
+        "unit：PDF 未說明是每人、每匹駱駝或每團"
+      ]
+    },
+    {
+      "code": "price-camel-2h",
+      "activity_code": "act-giza-camel-ride",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": "2 小時（6 座金字塔）",
+      "amount": 1000,
+      "currency": "EGP",
+      "unit": "unknown",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "作者稱為政府規定的均一價，未查證",
+      "includes": null,
+      "excludes": null,
+      "original_text": "兩小時，看六座金字塔，1000埃鎊，20美",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "_review": [
+        "unit：同上，未說明"
+      ]
+    },
+    {
+      "code": "price-camel-3h",
+      "activity_code": "act-giza-camel-ride",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": "3 小時（9 座金字塔）",
+      "amount": 1500,
+      "currency": "EGP",
+      "unit": "unknown",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "作者稱為政府規定的均一價，未查證",
+      "includes": null,
+      "excludes": null,
+      "original_text": "三小時，看九座金字塔，1500埃鎊，30美",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "_review": [
+        "unit：同上，未說明"
+      ]
+    },
+    {
+      "code": "price-camel-1h-usd",
+      "activity_code": "act-giza-camel-ride",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": "1 小時（3 座金字塔）",
+      "amount": 10,
+      "currency": "USD",
+      "unit": "unknown",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "一小時，看三座金字塔，500埃鎊，10美",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": "price-camel-1h",
+      "notes": "PDF 列出的美元對應價，與 500 EGP 為同一價格，預算不可重複計算。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-camel-2h-usd",
+      "activity_code": "act-giza-camel-ride",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": "2 小時（6 座金字塔）",
+      "amount": 20,
+      "currency": "USD",
+      "unit": "unknown",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "兩小時，看六座金字塔，1000埃鎊，20美",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": "price-camel-2h",
+      "notes": "美元對應價，不可重複計算。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-camel-3h-usd",
+      "activity_code": "act-giza-camel-ride",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": "3 小時（9 座金字塔）",
+      "amount": 30,
+      "currency": "USD",
+      "unit": "unknown",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "三小時，看九座金字塔，1500埃鎊，30美",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": "price-camel-3h",
+      "notes": "美元對應價，不可重複計算。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-abu-simbel-001",
+      "activity_code": "act-abu-simbel-private-car",
+      "vendor_code": "vendor-monty",
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 15,
+      "currency": "USD",
+      "unit": "per_person",
+      "group_size": 7,
+      "quantity": null,
+      "conditions": "七人包車",
+      "includes": null,
+      "excludes": null,
+      "original_text": "七人包車，一人15美金",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": "推算整車約 USD 105（15×7，非原文）。人數不同時每人價格可能不同。是否含門票未知。",
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-felucca-001",
+      "activity_code": "act-aswan-felucca",
+      "vendor_code": "vendor-monty",
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 20,
+      "currency": "USD",
+      "unit": "per_boat",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "兩小時",
+      "includes": null,
+      "excludes": null,
+      "original_text": "兩小時，一艘船20美金",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-hot-air-balloon-001",
+      "activity_code": "act-luxor-hot-air-balloon",
+      "vendor_code": "vendor-luxor-balloon",
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 1250,
+      "currency": "EGP",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": "住宿來回接送",
+      "excludes": null,
+      "original_text": "每人1250埃鎊，含住宿來回接送",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-dolphin-house-001",
+      "activity_code": "act-hurghada-dolphin-house",
+      "vendor_code": "vendor-hurghada-dolphin-house",
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 1000,
+      "currency": "EGP",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": "浮潛裝備、午餐、飲料、住宿接送；兩個浮潛點",
+      "excludes": null,
+      "original_text": "每人1000埃鎊，包含浮潛裝備、午餐、飲料和住宿接送",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-siwa-private-car-001",
+      "activity_code": "act-siwa-salt-lakes-sahara",
+      "vendor_code": "vendor-siwa-ali",
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 1000,
+      "currency": "EGP",
+      "unit": "per_vehicle",
+      "group_size": 2,
+      "quantity": null,
+      "conditions": "兩人包車；涵蓋天數未知",
+      "includes": "鹽湖、克莉奧佩特拉泉、沙利古堡、撒哈拉沙漠滑沙、沙漠烤雞晚餐",
+      "excludes": null,
+      "original_text": "兩人包車1000埃鎊",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "code": "price-visa-on-arrival",
+      "essential_code": "ess-visa",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": null,
+      "amount": 25,
+      "currency": "USD",
+      "unit": "per_person",
+      "group_size": null,
+      "quantity": null,
+      "conditions": null,
+      "includes": null,
+      "excludes": null,
+      "original_text": "簽證：落地簽 USD $25",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "_review": [
+        "unit：簽證費依性質推定為每人",
+        "我們的簽證資格與現行費用須另外查證"
+      ]
+    },
+    {
+      "code": "price-vodafone-sim",
+      "essential_code": "ess-sim",
+      "vendor_code": null,
+      "price_type": "historical_reference",
+      "option_label": "21GB／30 天",
+      "amount": 296,
+      "currency": "TWD",
+      "unit": "per_item",
+      "group_size": null,
+      "quantity": null,
+      "conditions": "開羅機場購買",
+      "includes": null,
+      "excludes": null,
+      "original_text": "網路：機場購買 Vodafone（21GB／30天）NT$296",
+      "quoted_at": "2025-08",
+      "last_verified_on": null,
+      "valid_from": null,
+      "valid_to": null,
+      "verification_status": "unverified",
+      "equivalent_of_code": null,
+      "notes": null,
+      "sources": [
+        {
+          "source": "SRC-001",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

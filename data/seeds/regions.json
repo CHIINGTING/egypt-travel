@@ -1,0 +1,20 @@
+{
+  "table": "regions",
+  "description": "旅遊區域。visit_status：planned = 主行程會去；optional = 視情況；reference_only = 只出現在參考資料，不在我們的行程中。",
+  "records": [
+    { "code": "cairo", "name_zh": "開羅", "name_en": "Cairo", "visit_status": "planned", "sort_order": 1, "sources": [{ "source": "SRC-000" }] },
+    { "code": "giza", "name_zh": "吉薩", "name_en": "Giza", "visit_status": "planned", "sort_order": 2, "sources": [{ "source": "SRC-000" }] },
+    { "code": "black-white-desert", "name_zh": "黑白沙漠", "name_en": "Black & White Desert", "visit_status": "planned", "sort_order": 3, "sources": [{ "source": "SRC-000" }] },
+    { "code": "aswan", "name_zh": "阿斯旺", "name_en": "Aswan", "visit_status": "planned", "sort_order": 4, "sources": [{ "source": "SRC-000" }] },
+    { "code": "abu-simbel", "name_zh": "阿布辛貝", "name_en": "Abu Simbel", "visit_status": "planned", "sort_order": 5, "sources": [{ "source": "SRC-000" }] },
+    { "code": "kom-ombo", "name_zh": "康孟波", "name_en": "Kom Ombo", "visit_status": "planned", "sort_order": 6, "sources": [{ "source": "SRC-000" }] },
+    { "code": "edfu", "name_zh": "埃德富", "name_en": "Edfu", "visit_status": "planned", "sort_order": 7, "sources": [{ "source": "SRC-000" }] },
+    { "code": "esna", "name_zh": "伊斯納", "name_en": "Esna", "visit_status": "planned", "sort_order": 8, "sources": [{ "source": "SRC-000" }] },
+    { "code": "luxor", "name_zh": "盧克索", "name_en": "Luxor", "visit_status": "planned", "sort_order": 9, "sources": [{ "source": "SRC-000" }] },
+    { "code": "hurghada", "name_zh": "胡爾加達", "name_en": "Hurghada", "visit_status": "planned", "sort_order": 10, "sources": [{ "source": "SRC-000" }] },
+    { "code": "siwa", "name_zh": "錫瓦", "name_en": "Siwa Oasis", "visit_status": "planned", "sort_order": 11, "sources": [{ "source": "SRC-000" }] },
+    { "code": "marsa-matruh", "name_zh": "馬特魯", "name_en": "Marsa Matruh", "visit_status": "optional", "sort_order": 12, "notes": "選擇性路線，04/15 視情況決定是否經過；不是已確認的目的地。", "sources": [{ "source": "SRC-000" }] },
+    { "code": "sharm-el-sheikh", "name_zh": "沙姆沙伊赫", "name_en": "Sharm El Sheikh", "visit_status": "reference_only", "sort_order": 90, "notes": "只出現在 SRC-001，不在我們的行程中。", "sources": [{ "source": "SRC-001", "pages": [3] }] },
+    { "code": "dahab", "name_zh": "達哈布", "name_en": "Dahab", "visit_status": "reference_only", "sort_order": 91, "notes": "只出現在 SRC-001，不在我們的行程中。", "sources": [{ "source": "SRC-001", "pages": [3] }] }
+  ]
+}
