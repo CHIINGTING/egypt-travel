@@ -12,7 +12,7 @@
 | Phase 0 前端架構（Vite、React、Tailwind、shadcn、ESLint、Vitest） | ✅ 完成，本機可執行 `npm run dev` |
 | GitHub repo `CHIINGTING/egypt-travel`（public，預設分支 `main`） | ✅ 已 push；舊的 `master` 已刪除 |
 | CI workflow | ✅ 通過 |
-| Deploy to GitHub Pages workflow | ❌ 失敗：**GitHub Pages 尚未啟用**（404） |
+| GitHub Pages | ✅ 2026-11-28 已啟用：https://chiingting.github.io/egypt-travel/ （目前是 Phase 0 首頁） |
 | Supabase 專案 | ✅ 已建立（ref `zpggpofzmvlcxhhmskia`）；Secrets 已設定 |
 | Phase 1 migration（4 個）＋ pgTAP（396 tests） | ✅ 已審查；2026-11-28 已套用到雲端（資料表是空的，212 筆行程資料尚未寫入） |
 | 私人檔案（SRC-001 PDF、原文摘錄、WhatsApp 聯絡方式） | ✅ 備份在 private repo `CHIINGTING/egypt-travel-private` |
@@ -47,7 +47,7 @@ Database Password、Secret key、service_role **不記錄在這裡**，由維護
 
 ## 3. 待辦（需要維護者手動處理）
 
-1. **啟用 GitHub Pages**：GitHub → Settings → Pages → Source 選「GitHub Actions」，然後重新執行失敗的 Deploy workflow（Actions 分頁，或 `gh run rerun <run id>`）。網址會是 `https://chiingting.github.io/egypt-travel/`。
+1. ~~啟用 GitHub Pages~~：✅ 已完成（Source 為 GitHub Actions）。
 2. **建立 Supabase 專案**（免費方案）：
    - https://supabase.com → New project，名稱 `egypt-travel`，Region 選 Tokyo 或 Singapore。
    - Data access 設定：✅ Enable Data API、❌ **不勾** Grant API access to new tables automatically、✅ Enable RLS on new tables automatically（原因見 DATA_SCHEMA §6）。
