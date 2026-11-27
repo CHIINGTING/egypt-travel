@@ -252,6 +252,9 @@ describe('repo.list / get', () => {
     const { client, calls } = mockClient([{ data: [] }])
     await createRepo(client, online).list('links', { deleted: 'only' })
     expect(argsOf(calls[0], 'not')).toEqual([['deleted_at', 'is', null]])
+    // 依伺服器時間（updated_at）排序，不依瀏覽器時鐘產生的 deleted_at
+    expect(argsOf(calls[0], 'order')[0]).toEqual(['updated_at', { ascending: false }])
+    expect(argsOf(calls[0], 'order').map((a) => a[0])).not.toContain('deleted_at')
   })
 
   it('prices 沒有 sort_order：只依 created_at、id 排序', async () => {

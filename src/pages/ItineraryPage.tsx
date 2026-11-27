@@ -1,51 +1,75 @@
+import { useEffect } from 'react'
+import { useSearchParams } from 'react-router'
 import { QueryState } from '@/components/QueryState'
-import { useTableList } from '@/data/queries'
-import { dayLabel, formatDay } from '@/lib/date'
-import { NIGHT_PLAN_LABELS } from '@/lib/labels'
+import { EditBlockedHint } from '@/components/entity/EditBlockedHint'
+import { DayTimelineCard } from '@/components/itinerary/DayTimelineCard'
+import { useItineraryActions } from '@/components/itinerary/use-itinerary-actions'
+import { useTripData } from '@/components/itinerary/use-trip-data'
+import { useCanEdit } from '@/hooks/use-can-edit'
 
-// Phase 2：只列出每天的地點與主辦人原文。完整時間軸（交通、活動、住宿…）在 Phase 3。
+/** 行程頁：18 天時間軸（Phase 3）。?day=N 會捲到第 N 天 */
 export function ItineraryPage() {
-  const days = useTableList('days')
+  const { data, pending } = useTripData()
+  const { canEdit } = useCanEdit()
+  const { actions, dialogs } = useItineraryActions(data)
+  const [params] = useSearchParams()
+  const focusDay = Number(params.get('day')) || null
+  const ready = data !== undefined
+
+  useEffect(() => {
+    if (!ready || !focusDay) return
+    document.getElementById(`day-${focusDay}`)?.scrollIntoView({ block: 'start' })
+  }, [ready, focusDay])
 
   return (
     <div className="space-y-4">
       <h1 className="text-2xl font-bold tracking-tight">行程</h1>
-      <QueryState query={days}>
-        {(rows) =>
-          rows.length === 0 ? (
-            <p className="text-muted-foreground">還沒有行程資料。</p>
-          ) : (
-            <ol className="space-y-3">
-              {[...rows]
-                .sort((a, b) => a.day_number - b.day_number)
-                .map((d) => (
-                  <li key={d.id} className="rounded-lg border bg-card p-4">
-                    <div className="flex flex-wrap items-baseline gap-x-2 text-sm text-muted-foreground">
-                      <span className="font-mono font-semibold text-foreground">
-                        {dayLabel(d.day_number)}
-                      </span>
-                      <span>{formatDay(d.date)}</span>
-                      <span className="ml-auto">
-                        過夜：{d.night_plan ? NIGHT_PLAN_LABELS[d.night_plan] : '待定'}
-                      </span>
-                    </div>
-                    <h2 className="mt-1 font-semibold break-words">
-                      {d.title ?? d.location_label ?? '待定'}
-                    </h2>
-                    {d.title && d.location_label && (
-                      <p className="text-sm break-words">{d.location_label}</p>
-                    )}
-                    {d.plan_text && (
-                      <p className="mt-1 text-sm whitespace-pre-line text-muted-foreground break-words">
-                        {d.plan_text}
-                      </p>
+      <EditBlockedHint />
+      {!data && pending ? (
+        <QueryState query={pending}>{() => null}</QueryState>
+      ) : data && data.days.length === 0 ? (
+        <p className="text-muted-foreground">還沒有行程資料。</p>
+      ) : data ? (
+        <>
+          <ol className="space-y-4">
+            {data.days.map((day) => (
+              <li key={day.id}>
+                <DayTimelineCard
+                  day={day}
+                  data={data}
+                  canEdit={canEdit}
+                  actions={actions}
+                  highlighted={focusDay === day.day_number}
+                />
+              </li>
+            ))}
+          </ol>
+          {data.unscheduled.length > 0 && (
+            <section aria-labelledby="unscheduled-heading" className="space-y-2">
+              <h2 id="unscheduled-heading" className="text-lg font-semibold">
+                尚未排入某天的項目
+              </h2>
+              <ul className="divide-y rounded-lg border bg-card">
+                {data.unscheduled.map((item) => (
+                  <li key={item.id} className="flex min-h-11 items-center gap-2 px-3 py-2">
+                    <span className="min-w-0 flex-1 break-words">{item.title}</span>
+                    {canEdit && (
+                      <button
+                        type="button"
+                        className="min-h-11 rounded-md px-3 text-sm underline"
+                        onClick={() => actions.editItem(item)}
+                      >
+                        編輯
+                      </button>
                     )}
                   </li>
                 ))}
-            </ol>
-          )
-        }
-      </QueryState>
+              </ul>
+            </section>
+          )}
+        </>
+      ) : null}
+      {dialogs}
     </div>
   )
 }

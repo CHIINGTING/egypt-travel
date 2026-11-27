@@ -23,3 +23,22 @@ export function moveItem<T>(list: readonly T[], from: number, to: number): T[] {
   out.splice(to, 0, item)
   return out
 }
+
+/** 加在清單最後面的 sort_order（空清單為 1） */
+export function sortOrderAfterLast(list: readonly { sort_order: number }[]): number {
+  const max = list.reduce<number | null>(
+    (m, r) => (m == null || r.sort_order > m ? r.sort_order : m),
+    null,
+  )
+  return sortOrderBetween(max, null) ?? 1
+}
+
+/** 依 sort_order 排序後，id 的下一筆的 sort_order（複製時插在原資料後面用）；最後一筆時回傳 null */
+export function nextSortOrder(
+  list: readonly { id: string; sort_order: number }[],
+  id: string,
+): number | null {
+  const sorted = [...list].sort((a, b) => a.sort_order - b.sort_order)
+  const i = sorted.findIndex((r) => r.id === id)
+  return i < 0 ? null : (sorted[i + 1]?.sort_order ?? null)
+}

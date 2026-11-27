@@ -131,7 +131,13 @@ export function createRepo(
       for (const [col, value] of Object.entries(opts.eq ?? {})) {
         q = value === null ? q.is(col, null) : q.eq(col, value)
       }
-      if (hasSortOrder(table)) q = q.order('sort_order', { ascending: true })
+      if (deleted === 'only') {
+        // 垃圾桶：最近刪除的在前。用 updated_at（刪除時由 DB trigger 以伺服器時間設定），
+        // 不用 deleted_at（由瀏覽器時鐘產生，不同裝置的時鐘可能不準）。
+        q = q.order('updated_at', { ascending: false })
+      } else if (hasSortOrder(table)) {
+        q = q.order('sort_order', { ascending: true })
+      }
       q = q.order('created_at', { ascending: true }).order('id', { ascending: true })
       const page = await run<Row<T>[]>(q.range(from, from + PAGE_SIZE - 1))
       out.push(...(page ?? []))

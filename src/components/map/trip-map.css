@@ -1,0 +1,62 @@
+/* 地圖區域標籤（Leaflet tooltip） */
+.leaflet-tooltip.region-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font:
+    600 12px/1.25 system-ui,
+    -apple-system,
+    'PingFang TC',
+    'Noto Sans TC',
+    sans-serif;
+  color: #0f172a;
+  background: rgb(255 255 255 / 0.92);
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.15);
+  cursor: pointer;
+}
+
+.region-label__body {
+  display: flex;
+  flex-direction: column;
+}
+
+.leaflet-tooltip.region-label::before {
+  display: none;
+}
+
+.region-label__days {
+  font-weight: 500;
+  font-size: 11px;
+  color: #0369a1;
+  font-variant-numeric: tabular-nums;
+}
+
+.leaflet-tooltip.region-label--optional,
+.leaflet-tooltip.region-label--reference,
+.leaflet-tooltip.region-label--idle {
+  color: #64748b;
+  border-style: dashed;
+  opacity: 0.85;
+}
+
+.leaflet-tooltip.region-label--optional .region-label__days,
+.leaflet-tooltip.region-label--reference .region-label__days,
+.leaflet-tooltip.region-label--idle .region-label__days {
+  color: #64748b;
+}
+
+.leaflet-tooltip.region-label--active {
+  border-color: #f59e0b;
+  background: #fffbeb;
+  z-index: 1000;
+}
+
+/* 觸控目標：縮放按鈕至少 44px */
+.leaflet-touch .leaflet-bar a {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+}

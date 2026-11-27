@@ -1,11 +1,11 @@
-import { CalendarDays, Ellipsis, LayoutDashboard, MapPinned, type LucideIcon } from 'lucide-react'
-import { NavLink, Outlet } from 'react-router'
+import { CalendarDays, Ellipsis, Map as MapIcon, MapPinned, type LucideIcon } from 'lucide-react'
+import { NavLink, Outlet, useLocation } from 'react-router'
 import { useRealtimeSync } from '@/data/realtime'
 import { cn } from '@/lib/utils'
 import { StatusBanner } from './StatusBanner'
 
 const NAV: { to: string; label: string; icon: LucideIcon; end?: boolean }[] = [
-  { to: '/', label: '總覽', icon: LayoutDashboard, end: true },
+  { to: '/', label: '地圖', icon: MapIcon, end: true },
   { to: '/itinerary', label: '行程', icon: CalendarDays },
   { to: '/regions', label: '區域', icon: MapPinned },
   { to: '/more', label: '更多', icon: Ellipsis },
@@ -14,6 +14,8 @@ const NAV: { to: string; label: string; icon: LucideIcon; end?: boolean }[] = [
 /** 手機：底部導覽列；桌機（md 以上）：左側側邊欄 */
 export function AppLayout() {
   useRealtimeSync()
+  // 地圖首頁在桌機使用較寬的版面（地圖＋清單並排）
+  const wide = useLocation().pathname === '/'
 
   return (
     <div className="min-h-svh md:pl-60">
@@ -44,7 +46,13 @@ export function AppLayout() {
 
       <div className="flex min-h-svh flex-col">
         <StatusBanner />
-        <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-4 pb-[calc(5rem+env(safe-area-inset-bottom))] md:px-8 md:pt-8 md:pb-10">
+        <main
+          className={cn(
+            'mx-auto w-full flex-1',
+            wide ? 'max-w-6xl' : 'max-w-3xl',
+            'px-4 pt-4 pb-[calc(5rem+env(safe-area-inset-bottom))] md:px-8 md:pt-8 md:pb-10',
+          )}
+        >
           <Outlet />
         </main>
       </div>

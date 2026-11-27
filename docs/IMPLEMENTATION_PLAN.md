@@ -68,17 +68,19 @@
 
 **完成條件**：repo 層單元測試通過；離線時可以顯示快取資料。
 
-## Phase 3 — 通用 CRUD 元件與行程頁
+## Phase 3 — 通用 CRUD 元件與行程頁（✅ 2026-11-28 完成；歷史紀錄入口待 Phase 6）
 
-- [ ] `EntityForm`：Zod + react-hook-form；手機用 Drawer、桌機用 Dialog。
-- [ ] `InlineEdit`（備註）、`StatusBadge` / `StatusToggle`（六種狀態的顏色與文字）、`PlanRoleBadge`（主方案／替代／參考）。
-- [ ] `RowActions`：編輯、複製、刪除（Undo Toast）、歷史紀錄。
-- [ ] `SortableList`：@dnd-kit，把手 + 長按，fractional `sort_order`，必要時重新編號。
-- [ ] `ConflictDialog`：比較你的內容與最新內容。
-- [ ] `SourceBadge`：來源代碼、頁碼、「未查證」標示；點擊顯示原文摘錄。
-- [ ] 行程頁：18 天時間軸（日期＋星期、地點原文、交通、活動、住宿、預估費用、文件、替代方案、備註）；跨夜交通同時顯示在兩天；候選活動依 `candidate_dates` 以淡色「候選」列在當天下方，不算入行程。
+- [x] `EntityForm`：Zod + react-hook-form；手機用 Drawer、桌機用 Dialog。
+- [x] `InlineEdit`（備註）、`StatusBadge` / `StatusToggle`（六種狀態的顏色與文字）、`PlanRoleBadge`（主方案／替代／參考）。
+- [x] `RowActions`：編輯、複製、刪除（Undo Toast）、歷史紀錄。
+- [x] `SortableList`：@dnd-kit，把手 + 長按，fractional `sort_order`，必要時重新編號。
+- [x] `ConflictDialog`：比較你的內容與最新內容。
+- [x] `SourceBadge`：來源代碼、頁碼、「未查證」標示；點擊顯示原文摘錄。
+- [x] 行程頁：18 天時間軸（日期＋星期、地點原文、交通、活動、住宿、預估費用、文件、替代方案、備註）；跨夜交通同時顯示在兩天；候選活動依 `candidate_dates` 以淡色「候選」列在當天下方，不算入行程。
 
 **完成條件**：在手機上完成驗收標準 1–4、11（見 REQUIREMENTS §6）。
+- [x] 地圖首頁（使用者追加需求）：Leaflet ＋ OpenStreetMap（lazy load）；區域標記與天數範圍、主行程路線（依交通方式區分線型）、選擇性／僅供參考區域淡色；點某天 ↔ 地圖聯動。每天所在區域由 `src/lib/trip-geography.ts` 從交通、住宿、景點等資料推導，不寫死；區域座標是前端常數 `src/lib/region-geo.ts`（近似值，只用於地圖顯示）。
+  - 推導規則：一天的起點是當天第一段交通的出發地；當天只有一段陸路交通時，其他項目的區域視為沿途停靠點（當天往返的側遊可能畫錯）。D01、D18 的國際航班不畫（台灣不是 region）。
 
 ## Phase 4 — 各資料模組
 

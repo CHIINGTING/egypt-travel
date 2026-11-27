@@ -1,10 +1,11 @@
 import { defaultShouldDehydrateQuery } from '@tanstack/react-query'
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client'
 import { HashRouter, Navigate, Route, Routes } from 'react-router'
+import { HomePage } from '@/pages/HomePage'
 import { ItineraryPage } from '@/pages/ItineraryPage'
 import { MorePage } from '@/pages/MorePage'
-import { OverviewPage } from '@/pages/OverviewPage'
 import { RegionsPage } from '@/pages/RegionsPage'
+import { Toaster } from '@/components/ui/sonner'
 import { AppLayout } from './AppLayout'
 import { CACHE_BUSTER, CACHE_MAX_AGE, createQueryClient, persister } from './query-client'
 
@@ -26,10 +27,16 @@ export function App() {
         },
       }}
     >
+      <Toaster
+        position="bottom-center"
+        closeButton
+        // 手機上避開底部導覽列
+        mobileOffset={{ bottom: 'calc(4.5rem + env(safe-area-inset-bottom))' }}
+      />
       <HashRouter>
         <Routes>
           <Route element={<AppLayout />}>
-            <Route index element={<OverviewPage />} />
+            <Route index element={<HomePage />} />
             <Route path="itinerary" element={<ItineraryPage />} />
             <Route path="regions" element={<RegionsPage />} />
             <Route path="more" element={<MorePage />} />
