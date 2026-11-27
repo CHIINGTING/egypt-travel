@@ -17,6 +17,8 @@
     "format:check": "prettier --check .",
     "check:bundle": "node scripts/check-bundle.mjs",
     "seed:validate": "node scripts/validate-seeds.mjs",
+    "seed:plan": "node scripts/seed-apply.mjs",
+    "seed:apply": "node scripts/seed-apply.mjs --apply",
     "db:start": "supabase start",
     "db:stop": "supabase stop",
     "db:reset": "supabase db reset",

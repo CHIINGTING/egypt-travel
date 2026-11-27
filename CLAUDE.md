@@ -26,7 +26,8 @@ npm run db:reset          # 重新套用 migrations
 npm run db:test           # pgTAP 測試
 npm run db:types          # 產生 src/data/database.types.ts
 npm run seed:validate     # 驗證 data/seeds/（代碼、關聯、幣別、日期、單位、頁碼、隱私）
-npm run seed:apply        # Phase 1 之後提供；insert-only，必須先取得使用者確認
+npm run seed:plan -- --target local|remote    # 預演（只讀），列出將新增的筆數
+npm run seed:apply -- --target local|remote   # insert-only；remote 必須先取得使用者確認
 npm run check:bundle      # build 後掃描 bundle 是否含高權限 key
 ```
 
