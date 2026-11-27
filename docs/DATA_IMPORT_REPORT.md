@@ -183,11 +183,11 @@ Seed 驗證：13 個檔案，共 212 筆
 | 8 | 中文譯名「祖韋拉門」與 Abeer 的英文拼字修正只放在顯示名稱，原文保留在 `name_original` | 是 |
 | 9 | 衝突檢查的門檻（轉乘 3 小時、潛水後 12／18 小時）是可調整的預設值，不是醫療或安全建議 | 是 |
 
-## 11. 尚未完成：寫入 Supabase
+## 11. 已寫入 Supabase（2026-11-28）
 
-目前沒有 Supabase 專案與憑證，也還沒有 migration，因此本次只完成本機準備。寫入步驟：
+使用者確認後執行 `npm run seed:apply -- --target remote --apply --yes`：
 
-1. 完成 Phase 0 手動設定與 Phase 1 migration（見 IMPLEMENTATION_PLAN）。
-2. `npm run seed:validate`。
-3. `node scripts/seed-apply.mjs --dry-run`（Phase 1 建立）確認 212 筆將新增、0 筆衝突。
-4. 取得使用者確認後執行 `npm run seed:apply`。
+- 新增 227 筆（212 筆資料 ＋ 15 筆 `source_links`），略過 0 筆；revisions 228 筆（含設定 `trips.source_id` 的 1 筆 update）。
+- 之後再跑 `npm run seed:plan -- --target remote`：將新增 0、已存在 227。
+- 抽查：D01 = 2027-04-01、D18 = 2027-04-18；4 個 vendors 的 phone 都是 null。
+- 從現在起 Supabase 是正式資料來源；`data/seeds/` 只是初始資料與復原基準。重跑 seed 只會補回不存在的列，不會覆蓋旅伴的修改（但會補回被硬刪的 seed 列，要永久移除須同時修改 seed 檔）。

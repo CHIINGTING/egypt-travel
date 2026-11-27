@@ -8,13 +8,13 @@
 | 項目 | 狀態 |
 |---|---|
 | 設計文件（ARCHITECTURE、REQUIREMENTS、DATA_SCHEMA v3、IMPLEMENTATION_PLAN、TRIP_OVERVIEW、DATA_IMPORT_REPORT） | ✅ 完成 |
-| 行程資料 `data/seeds/`（212 筆，`npm run seed:validate` 通過） | ✅ 完成，**尚未寫入資料庫** |
+| 行程資料 `data/seeds/`（212 筆，`npm run seed:validate` 通過） | ✅ 2026-11-28 已寫入雲端（227 筆，含 15 筆 source_links） |
 | Phase 0 前端架構（Vite、React、Tailwind、shadcn、ESLint、Vitest） | ✅ 完成，本機可執行 `npm run dev` |
 | GitHub repo `CHIINGTING/egypt-travel`（public，預設分支 `main`） | ✅ 已 push；舊的 `master` 已刪除 |
 | CI workflow | ✅ 通過 |
 | GitHub Pages | ✅ 2026-11-28 已啟用：https://chiingting.github.io/egypt-travel/ （目前是 Phase 0 首頁） |
 | Supabase 專案 | ✅ 已建立（ref `zpggpofzmvlcxhhmskia`）；Secrets 已設定 |
-| Phase 1 migration（4 個）＋ pgTAP（396 tests） | ✅ 已審查；2026-11-28 已套用到雲端（資料表是空的，212 筆行程資料尚未寫入） |
+| Phase 1 migration（4 個）＋ pgTAP（396 tests） | ✅ 已審查；2026-11-28 已套用到雲端 |
 | 私人檔案（SRC-001 PDF、原文摘錄、WhatsApp 聯絡方式） | ✅ 備份在 private repo `CHIINGTING/egypt-travel-private` |
 
 ## 2. 重灌後還原步驟
