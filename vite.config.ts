@@ -21,6 +21,10 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
-    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.mjs'],
+    // 整合測試（需要本機 Supabase）不放在預設的 npm test：用 npm run test:integration 執行
+    include: process.env.INTEGRATION
+      ? ['src/**/*.integration.test.ts']
+      : ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.mjs'],
+    exclude: process.env.INTEGRATION ? [] : ['**/node_modules/**', 'src/**/*.integration.test.ts'],
   },
 })

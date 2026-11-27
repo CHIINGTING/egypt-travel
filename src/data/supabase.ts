@@ -12,7 +12,10 @@ function createSupabaseClient(): SupabaseClient | null {
     )
     return null
   }
-  return createClient(url, publishableKey)
+  // 本專案不使用登入：關閉 session 保存與自動更新 token
+  return createClient(url, publishableKey, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+  })
 }
 
 /**

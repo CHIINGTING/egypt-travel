@@ -15,6 +15,7 @@
 | GitHub Pages | ✅ 2026-11-28 已啟用：https://chiingting.github.io/egypt-travel/ （目前是 Phase 0 首頁） |
 | Supabase 專案 | ✅ 已建立（ref `zpggpofzmvlcxhhmskia`）；Secrets 已設定 |
 | Phase 1 migration（4 個）＋ pgTAP（396 tests） | ✅ 已審查；2026-11-28 已套用到雲端 |
+| Phase 2 前端基礎（repo 層、Zod、離線快取、Realtime、唯讀、手機導覽） | ✅ 2026-11-28 完成；網站可瀏覽 18 天、區域，尚不能編輯（Phase 3） |
 | 私人檔案（SRC-001 PDF、原文摘錄、WhatsApp 聯絡方式） | ✅ 備份在 private repo `CHIINGTING/egypt-travel-private` |
 
 ## 2. 重灌後還原步驟

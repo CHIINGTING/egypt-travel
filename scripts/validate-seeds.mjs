@@ -1,12 +1,15 @@
 #!/usr/bin/env node
 // 驗證 data/seeds/*.json：代碼唯一、關聯存在、幣別、日期、計價單位、來源頁碼、隱私規則。
 // 不需要任何套件或憑證。用法：node scripts/validate-seeds.mjs [--json]
-// Phase 2 建立 Zod schema 後，欄位層級的驗證改由 src/schema 負責，本腳本保留跨檔關聯檢查。
+// 欄位層級（長度、範圍、必填、值域、價格規則）另外以 src/schema 的 Zod schema 驗證 seed 轉換後的列
+// （scripts/lib/seed-zod.mjs）；本腳本其餘部分負責跨檔關聯、主行程優先、隱私等檢查。
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { transformSeeds } from './lib/seed-transform.mjs'
+import { loadSchemas, validateRowsWithZod } from './lib/seed-zod.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const seedDir = join(root, 'data', 'seeds')
@@ -335,6 +338,18 @@ for (const rel of publicFiles()) {
   lines.forEach((line, i) => {
     if (looksLikePhone(line)) err(`${rel}:${i + 1}`, '含有電話號碼格式的字串；未確認可公開的聯絡方式只能放在 private/')
   })
+}
+
+// ---- 欄位層級驗證（Zod，src/schema）：驗證 seed-transform 轉換後的資料庫列 ------
+{
+  const rawTables = Object.fromEntries(
+    Object.entries(tables).map(([t, records]) => [t, records.map((r) => { const copy = { ...r }; delete copy._file; return copy })]),
+  )
+  const transformed = transformSeeds(rawTables)
+  for (const e of transformed.errors) err('seed-transform', e)
+  const { schemas, error } = await loadSchemas()
+  if (error) err('src/schema', error)
+  else for (const e of validateRowsWithZod(schemas, transformed.rows, trip?.supported_currencies)) errors.push(e)
 }
 
 // ---- 統計 -----------------------------------------------------------------

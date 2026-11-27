@@ -57,14 +57,14 @@
 
 **完成條件**：`supabase test db` 全數通過；遠端資料庫已套用 migration 與 seed（212 筆）。
 
-## Phase 2 — 前端基礎
+## Phase 2 — 前端基礎（✅ 2026-11-28 完成）
 
-- [ ] TanStack Query + IndexedDB persister；online / offline 偵測與提示列。
-- [ ] App Layout、手機底部導覽列（總覽／行程／區域／更多）、桌機側邊欄。
-- [ ] `src/schema/`：每張表的 Zod schema；Zod 與 DB 型別一致性測試。`seed:validate` 改為同時使用 Zod 驗證欄位。
-- [ ] `src/data/repo.ts`：`list`、`insert`、`update`（帶 version）、`softDelete`、`undelete`、`duplicate`、`reorder`；統一錯誤對應（`version_conflict`、`read_only`、`rate_limited`、驗證錯誤）。
-- [ ] `src/data/realtime.ts`：訂閱並 invalidate。
-- [ ] 讀取 `app_settings`，唯讀時全站停用編輯。
+- [x] TanStack Query + IndexedDB persister；online / offline 偵測與提示列。
+- [x] App Layout、手機底部導覽列（總覽／行程／區域／更多）、桌機側邊欄。
+- [x] `src/schema/`：每張表的 Zod schema；Zod 與 DB 型別一致性測試。`seed:validate` 改為同時使用 Zod 驗證欄位。
+- [x] `src/data/repo.ts`：`list`、`insert`、`update`（帶 version）、`softDelete`、`undelete`、`duplicate`、`reorder`；統一錯誤對應（`version_conflict`、`read_only`、`rate_limited`、驗證錯誤）。
+- [x] `src/data/realtime.ts`：訂閱並 invalidate。
+- [x] 讀取 `app_settings`，唯讀時全站停用編輯。
 
 **完成條件**：repo 層單元測試通過；離線時可以顯示快取資料。
 

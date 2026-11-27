@@ -23,11 +23,14 @@
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
     "noUncheckedIndexedAccess": true,
+    /* src/schema 會被 Node 的 type stripping 直接執行（scripts/validate-seeds.mjs） */
+    "erasableSyntaxOnly": true,
 
     /* Path alias（與 vite.config.ts、components.json 一致） */
     "paths": {
       "@/*": ["./src/*"]
     }
   },
-  "include": ["src"]
+  "include": ["src"],
+  "exclude": ["src/**/*.integration.test.ts"]
 }
