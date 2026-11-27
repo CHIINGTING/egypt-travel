@@ -39,6 +39,7 @@
 1. **啟用 GitHub Pages**：GitHub → Settings → Pages → Source 選「GitHub Actions」，然後重新執行失敗的 Deploy workflow（Actions 分頁，或 `gh run rerun <run id>`）。網址會是 `https://chiingting.github.io/egypt-travel/`。
 2. **建立 Supabase 專案**（免費方案）：
    - https://supabase.com → New project，名稱 `egypt-travel`，Region 選 Tokyo 或 Singapore。
+   - Data access 設定：✅ Enable Data API、❌ **不勾** Grant API access to new tables automatically、✅ Enable RLS on new tables automatically（原因見 DATA_SCHEMA §6）。
    - **Database Password 自己保管**（密碼管理器），不要貼到對話或 commit。
    - Project Settings → API Keys：取得 **Project URL** 與 **Publishable key**（`sb_publishable_…`）。**不要**使用 Secret key／service_role。
    - 填入 `.env.local` 的 `VITE_SUPABASE_URL`、`VITE_SUPABASE_PUBLISHABLE_KEY`，重新啟動 `npm run dev`，首頁會顯示「已設定」。

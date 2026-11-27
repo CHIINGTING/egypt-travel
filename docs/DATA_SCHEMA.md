@@ -455,6 +455,8 @@ grant execute on function public.restore_revision(bigint) to anon;
 | Storage `attachments` | 公開讀取；INSERT；無 UPDATE、DELETE |
 | 角色 `backup_reader` | 只給備份用：`USAGE` on public、`SELECT` on all tables（密碼在 Supabase 手動設定，不寫進 migration） |
 
+Supabase 專案設定為**不自動授權新資料表**（Data access → Grant API access to new tables automatically 關閉）、自動啟用 RLS。因此所有權限都必須由 migration 明確設定：Entity 表由 `app.attach_standard()` 授權；`revisions`、`app_settings` 需另外 `grant select … to anon`；RPC 需 `grant execute`。pgTAP 測試要涵蓋每張表的 anon 權限，避免漏授權。
+
 ## 7. Storage
 
 ```sql
